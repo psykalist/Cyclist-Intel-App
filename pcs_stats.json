@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T19:33:10.387799+00:00",
+  "updated_at": "2026-11-30T20:35:15.262484+00:00",
   "stats": {
     "riders/king-of-classics": {
       "label": "King of the classics",
@@ -9,7 +9,7 @@
       "notes": "Career points in one-day races; grows",
       "description": "Who is the best classics rider of alltime? Eddy Merckx has accumulated 22346 points over his career in one day races, Marianne Vos has 20118 points and Roger De Vlaeminck has 19525 points.",
       "url": "https://www.procyclingstats.com/statistics/riders/king-of-the-classics",
-      "fetched_at": "2026-11-23T19:30:12.817821+00:00",
+      "fetched_at": "2026-11-30T20:32:18.209242+00:00",
       "row_count": 40,
       "rows": [
         {
@@ -635,7 +635,7 @@
       "notes": "Career achievement; grows",
       "description": "Tadej Pogačar has accumulated the most badges in cycling.",
       "url": "https://www.procyclingstats.com/statistics/riders/most-badges",
-      "fetched_at": "2026-11-23T19:30:28.948445+00:00",
+      "fetched_at": "2026-11-30T20:32:34.358500+00:00",
       "row_count": 100,
       "rows": [
         {
@@ -1945,7 +1945,7 @@
       "notes": "Dynamic; shrinks after each DNF",
       "description": "",
       "url": "https://www.procyclingstats.com/statistics/riders/riders-without-dnf",
-      "fetched_at": "2026-11-23T19:30:39.365920+00:00",
+      "fetched_at": "2026-11-30T20:32:44.677807+00:00",
       "row_count": 50,
       "rows": [
         {
@@ -2308,7 +2308,7 @@
       "notes": "Career total; grows",
       "description": "List of riders with the most victories in the UCI WorldTour in 2026",
       "url": "https://www.procyclingstats.com/statistics/riders/wins-on-wt-level",
-      "fetched_at": "2026-11-23T19:30:50.615367+00:00",
+      "fetched_at": "2026-11-30T20:32:55.288332+00:00",
       "row_count": 93,
       "rows": [
         {
@@ -3344,7 +3344,7 @@
       "notes": "Career total; grows",
       "description": "How many victories had each world champion? had 23 wins when he was the world champion",
       "url": "https://www.procyclingstats.com/statistics/riders/wins-by-world-champions",
-      "fetched_at": "2026-11-23T19:31:01.141744+00:00",
+      "fetched_at": "2026-11-30T20:33:05.828455+00:00",
       "row_count": 84,
       "rows": [
         {
@@ -3945,7 +3945,7 @@
       "notes": "Career total; grows",
       "description": "has scored 1250 points in one day races in the WorldTour like Tour of Flanders, Paris-Roubaix and Classica San Sebastian.",
       "url": "https://www.procyclingstats.com/statistics/riders/wt-classics-ranking",
-      "fetched_at": "2026-11-23T19:31:17.059138+00:00",
+      "fetched_at": "2026-11-30T20:33:21.598134+00:00",
       "row_count": 50,
       "rows": [
         {
@@ -4308,7 +4308,7 @@
       "notes": "Career total; grows",
       "description": "has done a solo of 79.2 kilometre in Strade Bianche, which was the longest solo in 2026 in the WorldTour.",
       "url": "https://www.procyclingstats.com/statistics/riders/solo-victories",
-      "fetched_at": "2026-11-23T19:31:22.623374+00:00",
+      "fetched_at": "2026-11-30T20:33:27.225086+00:00",
       "row_count": 91,
       "rows": [
         {
@@ -5601,9 +5601,9 @@
       "subcategory": "season",
       "is_static": false,
       "notes": "Current season; updates early in year",
-      "description": "For so far known, Tadej Pogačar will start his season in Tour de France. Remco Evenepoel is scheduled for and Isaac del Toro is on the startlist of . This table lists the starting race of the top-100 best riders for the 2027 season.",
+      "description": "For so far known, Tadej Pogačar will start his season in Paris-Roubaix Hauts-de-France. Remco Evenepoel is scheduled for and Isaac del Toro is on the startlist of . This table lists the starting race of the top-100 best riders for the 2027 season.",
       "url": "https://www.procyclingstats.com/statistics/riders/where-will-the-top-100-start-their-season",
-      "fetched_at": "2026-11-23T19:31:44.465906+00:00",
+      "fetched_at": "2026-11-30T20:33:49.237440+00:00",
       "row_count": 100,
       "rows": [
         {
@@ -5611,8 +5611,8 @@
           "type": "rider",
           "slug": "tadej-pogacar",
           "name": "POGAČAR Tadej",
-          "date": "2027-07-02",
-          "race": "Tour de France"
+          "date": "2027-04-11",
+          "race": "Paris-Roubaix Hauts-de-France"
         },
         {
           "pos": 2,
@@ -5676,19 +5676,25 @@
           "pos": 11,
           "type": "rider",
           "slug": "wout-van-aert",
-          "name": "VAN AERT Wout"
+          "name": "VAN AERT Wout",
+          "date": "2027-01-01",
+          "race": "X2O Badkamers Trofee - GP Sven Nys"
         },
         {
           "pos": 12,
           "type": "rider",
           "slug": "paul-magnier",
-          "name": "MAGNIER Paul"
+          "name": "MAGNIER Paul",
+          "date": "2027-01-19",
+          "race": "Santos Tour Down Under ME"
         },
         {
           "pos": 13,
           "type": "rider",
           "slug": "richard-carapaz",
-          "name": "CARAPAZ Richard"
+          "name": "CARAPAZ Richard",
+          "date": "2027-05-08",
+          "race": "Giro d'Italia"
         },
         {
           "pos": 14,
@@ -5800,7 +5806,9 @@
           "pos": 31,
           "type": "rider",
           "slug": "tim-merlier",
-          "name": "MERLIER Tim"
+          "name": "MERLIER Tim",
+          "date": "2027-01-02",
+          "race": "Telenet Superprestige - Cyclocross Gullegem"
         },
         {
           "pos": 32,
@@ -5908,7 +5916,9 @@
           "pos": 49,
           "type": "rider",
           "slug": "milan-fretin",
-          "name": "FRETIN Milan"
+          "name": "FRETIN Milan",
+          "date": "2027-02-14",
+          "race": "Clasica de Almeria"
         },
         {
           "pos": 50,
@@ -6056,7 +6066,9 @@
           "pos": 73,
           "type": "rider",
           "slug": "egan-bernal",
-          "name": "BERNAL Egan"
+          "name": "BERNAL Egan",
+          "date": "2027-01-26",
+          "race": "Tour Colombia"
         },
         {
           "pos": 74,
@@ -6172,7 +6184,9 @@
           "pos": 92,
           "type": "rider",
           "slug": "jhonatan-narvaez",
-          "name": "NARVÁEZ Jhonatan"
+          "name": "NARVÁEZ Jhonatan",
+          "date": "2027-01-19",
+          "race": "Santos Tour Down Under ME"
         },
         {
           "pos": 93,
@@ -6232,7 +6246,7 @@
       "notes": "PCS scores; update seasonally",
       "description": "Looking at the 5 specialties of climbing, sprinting, classics, time trial and classification, Philippe Gilbert ranks the highest of the active riders before Wout Aert and Mathieu Poel.",
       "url": "https://www.procyclingstats.com/statistics/riders/most-allround-riders",
-      "fetched_at": "2026-11-23T19:31:49.615212+00:00",
+      "fetched_at": "2026-11-30T20:33:54.389182+00:00",
       "row_count": 50,
       "rows": [
         {
@@ -6244,7 +6258,7 @@
           "one_day_races": "12187",
           "time_trial": "1430",
           "sprint": "2326",
-          "climber": "3546",
+          "climber": "3512",
           "hills": "5375"
         },
         {
@@ -6268,7 +6282,7 @@
           "one_day_races": "8996",
           "time_trial": "1150",
           "sprint": "1716",
-          "climber": "1339",
+          "climber": "1333",
           "hills": "4819"
         },
         {
@@ -6292,7 +6306,7 @@
           "one_day_races": "3747",
           "time_trial": "804",
           "sprint": "1053",
-          "climber": "1153",
+          "climber": "994",
           "hills": "968"
         },
         {
@@ -6340,7 +6354,7 @@
           "one_day_races": "8565",
           "time_trial": "1704",
           "sprint": "2171",
-          "climber": "2545",
+          "climber": "2517",
           "hills": "8138"
         },
         {
@@ -6352,7 +6366,7 @@
           "one_day_races": "1453",
           "time_trial": "1981",
           "sprint": "449",
-          "climber": "501",
+          "climber": "491",
           "hills": "1549"
         },
         {
@@ -6374,7 +6388,7 @@
           "name": "KÜNG Stefan",
           "gc": "1363",
           "one_day_races": "2780",
-          "time_trial": "6704",
+          "time_trial": "6750",
           "sprint": "410",
           "climber": "598",
           "hills": "1806"
@@ -6436,7 +6450,7 @@
           "one_day_races": "2355",
           "time_trial": "1211",
           "sprint": "349",
-          "climber": "2874",
+          "climber": "2870",
           "hills": "1681"
         },
         {
@@ -6676,7 +6690,7 @@
           "one_day_races": "3342",
           "time_trial": "289",
           "sprint": "4623",
-          "climber": "251",
+          "climber": "250",
           "hills": "2981"
         },
         {
@@ -6700,7 +6714,7 @@
           "one_day_races": "5126",
           "time_trial": "2081",
           "sprint": "240",
-          "climber": "7771",
+          "climber": "7706",
           "hills": "4171"
         },
         {
@@ -6712,7 +6726,7 @@
           "one_day_races": "1720",
           "time_trial": "606",
           "sprint": "239",
-          "climber": "887",
+          "climber": "869",
           "hills": "760"
         },
         {
@@ -6760,7 +6774,7 @@
           "one_day_races": "2450",
           "time_trial": "1405",
           "sprint": "231",
-          "climber": "535",
+          "climber": "532",
           "hills": "1553"
         },
         {
@@ -6784,7 +6798,7 @@
           "one_day_races": "683",
           "time_trial": "3681",
           "sprint": "223",
-          "climber": "495",
+          "climber": "485",
           "hills": "916"
         },
         {
@@ -6808,7 +6822,7 @@
           "one_day_races": "2006",
           "time_trial": "946",
           "sprint": "221",
-          "climber": "2232",
+          "climber": "2191",
           "hills": "1474"
         },
         {
@@ -6820,7 +6834,7 @@
           "one_day_races": "3946",
           "time_trial": "1501",
           "sprint": "220",
-          "climber": "2618",
+          "climber": "2612",
           "hills": "3275"
         },
         {
@@ -6845,7 +6859,7 @@
       "notes": "PCS scores; update seasonally",
       "description": "Mark Cavendish has scored the most points in the sprint, far more than any other cycling specialty. Philippe Gilbert has scored most points in classics, where Tony Martin has the most points in time trials.",
       "url": "https://www.procyclingstats.com/statistics/riders/single-specialty-riders",
-      "fetched_at": "2026-11-23T19:31:54.779435+00:00",
+      "fetched_at": "2026-11-30T20:33:59.549823+00:00",
       "row_count": 20,
       "rows": [
         {
@@ -6858,7 +6872,7 @@
           "gc": "1057",
           "classic": "3011",
           "time_trial": "712",
-          "climb": "93",
+          "climb": "82",
           "hills": "2065"
         },
         {
@@ -6988,7 +7002,7 @@
           "gc": "236",
           "classic": "1530",
           "time_trial": "8",
-          "climb": "25",
+          "climb": "18",
           "hills": "268"
         },
         {
@@ -7066,7 +7080,7 @@
           "gc": "305",
           "classic": "1232",
           "time_trial": "301",
-          "climb": "15",
+          "climb": "11",
           "hills": "155"
         },
         {
@@ -7118,7 +7132,7 @@
       "notes": "Career total; grows",
       "description": "has 63 victories in time trials and a grand total of 1130 points. Runner-up is with 1017 points in time trials and has 957 points obtained in his career.",
       "url": "https://www.procyclingstats.com/statistics/riders/all-time-time-trial-ranking",
-      "fetched_at": "2026-11-23T19:32:00.132866+00:00",
+      "fetched_at": "2026-11-30T20:34:04.903464+00:00",
       "row_count": 100,
       "rows": [
         {
@@ -7196,21 +7210,13 @@
         {
           "pos": 10,
           "type": "rider",
-          "slug": "filippo-ganna",
-          "name": "GANNA Filippo",
-          "points": "675",
-          "wins": "33"
-        },
-        {
-          "pos": 11,
-          "type": "rider",
           "slug": "miguel-indurain",
           "name": "INDURÁIN Miguel",
           "points": "670",
           "wins": "31"
         },
         {
-          "pos": 12,
+          "pos": 11,
           "type": "rider",
           "slug": "erik-breukink",
           "name": "BREUKINK Erik",
@@ -7218,7 +7224,7 @@
           "wins": "23"
         },
         {
-          "pos": 13,
+          "pos": 12,
           "type": "rider",
           "slug": "lance-armstrong",
           "name": "ARMSTRONG Lance",
@@ -7226,7 +7232,7 @@
           "wins": "24"
         },
         {
-          "pos": 14,
+          "pos": 13,
           "type": "rider",
           "slug": "felice-gimondi",
           "name": "GIMONDI Felice",
@@ -7234,7 +7240,7 @@
           "wins": "23"
         },
         {
-          "pos": 15,
+          "pos": 14,
           "type": "rider",
           "slug": "gerrie-knetemann",
           "name": "KNETEMANN Gerrie",
@@ -7242,15 +7248,7 @@
           "wins": "25"
         },
         {
-          "pos": 16,
-          "type": "rider",
-          "slug": "stefan-kung",
-          "name": "KÜNG Stefan",
-          "points": "607",
-          "wins": "24"
-        },
-        {
-          "pos": 17,
+          "pos": 15,
           "type": "rider",
           "slug": "david-millar",
           "name": "MILLAR David",
@@ -7258,7 +7256,7 @@
           "wins": "20"
         },
         {
-          "pos": 18,
+          "pos": 16,
           "type": "rider",
           "slug": "fausto-coppi",
           "name": "COPPI Fausto",
@@ -7266,15 +7264,15 @@
           "wins": "21"
         },
         {
-          "pos": 19,
+          "pos": 17,
           "type": "rider",
-          "slug": "remco-evenepoel",
-          "name": "EVENEPOEL Remco",
-          "points": "550",
-          "wins": "28"
+          "slug": "filippo-ganna",
+          "name": "GANNA Filippo",
+          "points": "575",
+          "wins": "33"
         },
         {
-          "pos": 20,
+          "pos": 18,
           "type": "rider",
           "slug": "sean-kelly",
           "name": "KELLY Sean",
@@ -7282,7 +7280,15 @@
           "wins": "26"
         },
         {
-          "pos": 21,
+          "pos": 19,
+          "type": "rider",
+          "slug": "stefan-kung",
+          "name": "KÜNG Stefan",
+          "points": "547",
+          "wins": "24"
+        },
+        {
+          "pos": 20,
           "type": "rider",
           "slug": "abraham-olano-manzano",
           "name": "OLANO Abraham",
@@ -7290,7 +7296,7 @@
           "wins": "27"
         },
         {
-          "pos": 22,
+          "pos": 21,
           "type": "rider",
           "slug": "joaquim-agostinho",
           "name": "AGOSTINHO Joaquim",
@@ -7298,15 +7304,7 @@
           "wins": "25"
         },
         {
-          "pos": 23,
-          "type": "rider",
-          "slug": "primoz-roglic",
-          "name": "ROGLIČ Primož",
-          "points": "540",
-          "wins": "21"
-        },
-        {
-          "pos": 24,
+          "pos": 22,
           "type": "rider",
           "slug": "luis-ocana",
           "name": "OCAÑA Luis",
@@ -7314,7 +7312,7 @@
           "wins": "24"
         },
         {
-          "pos": 25,
+          "pos": 23,
           "type": "rider",
           "slug": "francesco-moser",
           "name": "MOSER Francesco",
@@ -7322,7 +7320,7 @@
           "wins": "41"
         },
         {
-          "pos": 26,
+          "pos": 24,
           "type": "rider",
           "slug": "thierry-marie",
           "name": "MARIE Thierry",
@@ -7330,7 +7328,7 @@
           "wins": "26"
         },
         {
-          "pos": 27,
+          "pos": 25,
           "type": "rider",
           "slug": "rohan-dennis",
           "name": "DENNIS Rohan",
@@ -7338,7 +7336,7 @@
           "wins": "22"
         },
         {
-          "pos": 28,
+          "pos": 26,
           "type": "rider",
           "slug": "tom-dumoulin",
           "name": "DUMOULIN Tom",
@@ -7346,7 +7344,15 @@
           "wins": "17"
         },
         {
-          "pos": 29,
+          "pos": 27,
+          "type": "rider",
+          "slug": "primoz-roglic",
+          "name": "ROGLIČ Primož",
+          "points": "510",
+          "wins": "21"
+        },
+        {
+          "pos": 28,
           "type": "rider",
           "slug": "laurent-jalabert",
           "name": "JALABERT Laurent",
@@ -7354,7 +7360,7 @@
           "wins": "14"
         },
         {
-          "pos": 30,
+          "pos": 29,
           "type": "rider",
           "slug": "christopher-boardman",
           "name": "BOARDMAN Chris",
@@ -7362,7 +7368,7 @@
           "wins": "40"
         },
         {
-          "pos": 31,
+          "pos": 30,
           "type": "rider",
           "slug": "ferdinand-kubler",
           "name": "KÜBLER Ferdinand",
@@ -7370,12 +7376,20 @@
           "wins": "10"
         },
         {
-          "pos": 32,
+          "pos": 31,
           "type": "rider",
           "slug": "stephen-roche",
           "name": "ROCHE Stephen",
           "points": "472",
           "wins": "16"
+        },
+        {
+          "pos": 32,
+          "type": "rider",
+          "slug": "remco-evenepoel",
+          "name": "EVENEPOEL Remco",
+          "points": "470",
+          "wins": "28"
         },
         {
           "pos": 33,
@@ -7407,7 +7421,7 @@
           "slug": "melchor-mauri",
           "name": "MAURI Melchor",
           "points": "451",
-          "wins": "19"
+          "wins": "18"
         },
         {
           "pos": 37,
@@ -7503,7 +7517,7 @@
           "slug": "serhiy-honchar",
           "name": "HONCHAR Serhiy",
           "points": "402",
-          "wins": "21"
+          "wins": "22"
         },
         {
           "pos": 49,
@@ -7644,21 +7658,13 @@
         {
           "pos": 66,
           "type": "rider",
-          "slug": "tadej-pogacar",
-          "name": "POGAČAR Tadej",
-          "points": "345",
-          "wins": "10"
-        },
-        {
-          "pos": 67,
-          "type": "rider",
           "slug": "richie-porte",
           "name": "PORTE Richie",
           "points": "340",
           "wins": "8"
         },
         {
-          "pos": 68,
+          "pos": 67,
           "type": "rider",
           "slug": "jean-brankart",
           "name": "BRANKART Jean",
@@ -7666,7 +7672,7 @@
           "wins": "7"
         },
         {
-          "pos": 69,
+          "pos": 68,
           "type": "rider",
           "slug": "victor-campenaerts",
           "name": "CAMPENAERTS Victor",
@@ -7674,7 +7680,7 @@
           "wins": "7"
         },
         {
-          "pos": 70,
+          "pos": 69,
           "type": "rider",
           "slug": "vasil-kiryienka",
           "name": "KIRYIENKA Vasil",
@@ -7682,7 +7688,7 @@
           "wins": "11"
         },
         {
-          "pos": 71,
+          "pos": 70,
           "type": "rider",
           "slug": "cadel-evans",
           "name": "EVANS Cadel",
@@ -7690,7 +7696,7 @@
           "wins": "4"
         },
         {
-          "pos": 72,
+          "pos": 71,
           "type": "rider",
           "slug": "bert-oosterbosch",
           "name": "OOSTERBOSCH Bert",
@@ -7698,7 +7704,7 @@
           "wins": "25"
         },
         {
-          "pos": 73,
+          "pos": 72,
           "type": "rider",
           "slug": "joseph-planckaert",
           "name": "PLANCKAERT Joseph",
@@ -7706,7 +7712,7 @@
           "wins": "2"
         },
         {
-          "pos": 74,
+          "pos": 73,
           "type": "rider",
           "slug": "andreas-kloden",
           "name": "KLÖDEN Andreas",
@@ -7714,7 +7720,7 @@
           "wins": "9"
         },
         {
-          "pos": 75,
+          "pos": 74,
           "type": "rider",
           "slug": "giuseppe-saronni",
           "name": "SARONNI Giuseppe",
@@ -7722,7 +7728,7 @@
           "wins": "15"
         },
         {
-          "pos": 76,
+          "pos": 75,
           "type": "rider",
           "slug": "jonathan-castroviejo",
           "name": "CASTROVIEJO Jonathan",
@@ -7730,7 +7736,7 @@
           "wins": "11"
         },
         {
-          "pos": 77,
+          "pos": 76,
           "type": "rider",
           "slug": "alexandr-vinokourov",
           "name": "VINOKUROV Alexandr",
@@ -7738,7 +7744,7 @@
           "wins": "9"
         },
         {
-          "pos": 78,
+          "pos": 77,
           "type": "rider",
           "slug": "alejandro-valverde",
           "name": "VALVERDE Alejandro",
@@ -7746,7 +7752,7 @@
           "wins": "8"
         },
         {
-          "pos": 79,
+          "pos": 78,
           "type": "rider",
           "slug": "bobby-julich",
           "name": "JULICH Bobby",
@@ -7754,7 +7760,7 @@
           "wins": "7"
         },
         {
-          "pos": 80,
+          "pos": 79,
           "type": "rider",
           "slug": "gustav-larsson",
           "name": "LARSSON Gustav Erik",
@@ -7762,7 +7768,7 @@
           "wins": "13"
         },
         {
-          "pos": 81,
+          "pos": 80,
           "type": "rider",
           "slug": "nino-defilippis",
           "name": "DEFILIPPIS Nino",
@@ -7770,7 +7776,7 @@
           "wins": "1"
         },
         {
-          "pos": 82,
+          "pos": 81,
           "type": "rider",
           "slug": "marino-lejarreta",
           "name": "LEJARRETA Marino",
@@ -7778,7 +7784,7 @@
           "wins": "9"
         },
         {
-          "pos": 83,
+          "pos": 82,
           "type": "rider",
           "slug": "tyler-hamilton",
           "name": "HAMILTON Tyler",
@@ -7786,7 +7792,7 @@
           "wins": "7"
         },
         {
-          "pos": 84,
+          "pos": 83,
           "type": "rider",
           "slug": "phil-anderson",
           "name": "ANDERSON Phil",
@@ -7794,7 +7800,7 @@
           "wins": "6"
         },
         {
-          "pos": 85,
+          "pos": 84,
           "type": "rider",
           "slug": "herman-van-springel",
           "name": "VAN SPRINGEL Herman",
@@ -7802,7 +7808,7 @@
           "wins": "8"
         },
         {
-          "pos": 86,
+          "pos": 85,
           "type": "rider",
           "slug": "michael-rogers",
           "name": "ROGERS Michael",
@@ -7810,7 +7816,7 @@
           "wins": "7"
         },
         {
-          "pos": 87,
+          "pos": 86,
           "type": "rider",
           "slug": "gosta-pettersson",
           "name": "PETTERSSON Gösta",
@@ -7818,7 +7824,7 @@
           "wins": "11"
         },
         {
-          "pos": 88,
+          "pos": 87,
           "type": "rider",
           "slug": "eric-vanderaerden",
           "name": "VANDERAERDEN Eric",
@@ -7826,7 +7832,7 @@
           "wins": "17"
         },
         {
-          "pos": 89,
+          "pos": 88,
           "type": "rider",
           "slug": "jelle-nijdam",
           "name": "NIJDAM Jelle",
@@ -7834,7 +7840,7 @@
           "wins": "21"
         },
         {
-          "pos": 90,
+          "pos": 89,
           "type": "rider",
           "slug": "pedro-delgado",
           "name": "DELGADO Pedro",
@@ -7842,7 +7848,7 @@
           "wins": "4"
         },
         {
-          "pos": 91,
+          "pos": 90,
           "type": "rider",
           "slug": "stan-ockers",
           "name": "OCKERS Stan",
@@ -7850,15 +7856,7 @@
           "wins": "0"
         },
         {
-          "pos": 92,
-          "type": "rider",
-          "slug": "joao-almeida",
-          "name": "ALMEIDA João",
-          "points": "280",
-          "wins": "4"
-        },
-        {
-          "pos": 93,
+          "pos": 91,
           "type": "rider",
           "slug": "jens-voigt",
           "name": "VOIGT Jens",
@@ -7866,7 +7864,7 @@
           "wins": "13"
         },
         {
-          "pos": 94,
+          "pos": 92,
           "type": "rider",
           "slug": "giancarlo-astrua",
           "name": "ASTRUA Giancarlo",
@@ -7874,7 +7872,7 @@
           "wins": "2"
         },
         {
-          "pos": 95,
+          "pos": 93,
           "type": "rider",
           "slug": "rolf-graf",
           "name": "GRAF Rolf",
@@ -7882,7 +7880,7 @@
           "wins": "9"
         },
         {
-          "pos": 96,
+          "pos": 94,
           "type": "rider",
           "slug": "michael-rich",
           "name": "RICH Michael",
@@ -7890,7 +7888,7 @@
           "wins": "24"
         },
         {
-          "pos": 97,
+          "pos": 95,
           "type": "rider",
           "slug": "charly-mottet",
           "name": "MOTTET Charly",
@@ -7898,15 +7896,7 @@
           "wins": "11"
         },
         {
-          "pos": 98,
-          "type": "rider",
-          "slug": "nelson-oliveira",
-          "name": "OLIVEIRA Nelson",
-          "points": "271",
-          "wins": "4"
-        },
-        {
-          "pos": 99,
+          "pos": 96,
           "type": "rider",
           "slug": "freddy-maertens",
           "name": "MAERTENS Freddy",
@@ -7914,11 +7904,35 @@
           "wins": "27"
         },
         {
-          "pos": 100,
+          "pos": 97,
           "type": "rider",
           "slug": "vittorio-adorni",
           "name": "ADORNI Vittorio",
           "points": "270",
+          "wins": "7"
+        },
+        {
+          "pos": 98,
+          "type": "rider",
+          "slug": "nelson-oliveira",
+          "name": "OLIVEIRA Nelson",
+          "points": "269",
+          "wins": "4"
+        },
+        {
+          "pos": 99,
+          "type": "rider",
+          "slug": "antonio-gomez-del-moral",
+          "name": "GÓMEZ Antonio",
+          "points": "268",
+          "wins": "4"
+        },
+        {
+          "pos": 100,
+          "type": "rider",
+          "slug": "bernardo-ruiz",
+          "name": "RUIZ Bernardo",
+          "points": "267",
           "wins": "7"
         }
       ]
@@ -7931,7 +7945,7 @@
       "notes": "Career total; grows",
       "description": "The rider with the most starts in grand tours is TOSATTO Matteo with 34 starts. He started 12 times in the Tour de France, 13 times in the Giro d",
       "url": "https://www.procyclingstats.com/statistics/grandtours/most-starts",
-      "fetched_at": "2026-11-23T19:32:16.128610+00:00",
+      "fetched_at": "2026-11-30T20:34:20.953348+00:00",
       "row_count": 50,
       "rows": [
         {
@@ -8494,7 +8508,7 @@
       "notes": "Career total; grows",
       "description": "Who has the most grand tour wins? has won 11 grand tours, before (10) and (9).",
       "url": "https://www.procyclingstats.com/statistics/grandtours/most-wins",
-      "fetched_at": "2026-11-23T19:32:21.361530+00:00",
+      "fetched_at": "2026-11-30T20:34:26.239223+00:00",
       "row_count": 50,
       "rows": [
         {
@@ -8957,7 +8971,7 @@
       "notes": "Career achievement; grows",
       "description": "There are 116 riders that have won at least one stage in the grand tours Tour de France, Giro d",
       "url": "https://www.procyclingstats.com/statistics/grandtours/stage-winners-in-all-3-gts",
-      "fetched_at": "2026-11-23T19:32:26.645271+00:00",
+      "fetched_at": "2026-11-30T20:34:31.525306+00:00",
       "row_count": 116,
       "rows": [
         {
@@ -10246,7 +10260,7 @@
       "notes": "Career total; grows",
       "description": "With a total of 64 stage wins, Eddy Merckx has won the most stages in the grand tours. He won 24 stage in the Giro d",
       "url": "https://www.procyclingstats.com/statistics/grandtours/most-stage-wins",
-      "fetched_at": "2026-11-23T19:32:32.042833+00:00",
+      "fetched_at": "2026-11-30T20:34:36.821565+00:00",
       "row_count": 50,
       "rows": [
         {
@@ -10759,7 +10773,7 @@
       "notes": "Career total; grows",
       "description": "Soudal Quick-Step has won 106 stages in the last 10 season in the grand tours. Second is UAE Team Emirates - XRG with 89 wins, before Team Visma | Lease a Bike with 80 victories.",
       "url": "https://www.procyclingstats.com/statistics/grandtours/stage-wins-by-teams",
-      "fetched_at": "2026-11-23T19:32:37.296062+00:00",
+      "fetched_at": "2026-11-30T20:34:42.040859+00:00",
       "row_count": 42,
       "rows": [
         {
@@ -11108,7 +11122,7 @@
       "notes": "Career total; grows",
       "description": "There are 123 riders that have won more than one monumental classic. Eddy Merckx has won the most monuments, 19 in total. With 229 victories, Belgium has the most victories by nation.",
       "url": "https://www.procyclingstats.com/statistics/monuments/most-wins",
-      "fetched_at": "2026-11-23T19:32:42.582644+00:00",
+      "fetched_at": "2026-11-30T20:34:47.236418+00:00",
       "row_count": 123,
       "rows": [
         {
@@ -13523,7 +13537,7 @@
       "notes": "Current season team stats",
       "description": "What team has the most wins? Who has the youngest or oldest riders on their squad? And which team is on average the youngest this season? You can find all team related statistics on this page.",
       "url": "https://www.procyclingstats.com/statistics/teams",
-      "fetched_at": "2026-11-23T19:32:48.971188+00:00",
+      "fetched_at": "2026-11-30T20:34:53.467518+00:00",
       "row_count": 40,
       "rows": [
         {
@@ -13856,7 +13870,7 @@
       "notes": "Current season nation stats",
       "description": "There are 76 from Belgium listed at a WorldTour team in 2026. Italy and France are respectively 2nd and 3rd with 57 and 56 riders.",
       "url": "https://www.procyclingstats.com/statistics/nations",
-      "fetched_at": "2026-11-23T19:32:54.124652+00:00",
+      "fetched_at": "2026-11-30T20:34:58.724046+00:00",
       "row_count": 39,
       "rows": [
         {
@@ -14689,7 +14703,7 @@
       "notes": "Career totals; grows",
       "description": "Statistics on the seven major tours in cycling; Volta a Catalunya, Itzulia Basque Country, Paris-Nice, Tour de Suisse, Critérium du Dauphiné, Tour de Romandie and Tirreno-Adriatico.",
       "url": "https://www.procyclingstats.com/statistics/major-tours",
-      "fetched_at": "2026-11-23T19:32:59.365569+00:00",
+      "fetched_at": "2026-11-30T20:35:04.054939+00:00",
       "row_count": 7,
       "rows": [
         {
@@ -14763,7 +14777,7 @@
       "notes": "Updates as teams change equipment",
       "description": "Alpecin - Premier Tech is riding on Canyon bikes, Shimano for the groupset and Shimano wheels.",
       "url": "https://www.procyclingstats.com/statistics/gear",
-      "fetched_at": "2026-11-23T19:33:04.527276+00:00",
+      "fetched_at": "2026-11-30T20:35:09.322827+00:00",
       "row_count": 18,
       "rows": [
         {
@@ -14956,7 +14970,7 @@
       "notes": "Career totals; grows",
       "description": "The Montjuïc was visited 280 times in all races, 280 more than Col du Tourmalet (115) and Col d",
       "url": "https://www.procyclingstats.com/statistics/climbs/most-visited",
-      "fetched_at": "2026-11-23T19:33:10.387777+00:00",
+      "fetched_at": "2026-11-30T20:35:15.262460+00:00",
       "row_count": 50,
       "rows": [
         {
@@ -15319,7 +15333,7 @@
       "notes": "Shrinks as season progresses",
       "description": "Bram Welten, Stephen Williams and Archie Ryan are among the riders with no start yet this season.",
       "url": "https://www.procyclingstats.com/statistics/riders/riders-with-no-starts-yet",
-      "fetched_at": "2026-11-23T19:29:55.118803+00:00",
+      "fetched_at": "2026-11-30T20:32:00.409610+00:00",
       "row_count": 7,
       "rows": [
         {
@@ -15386,9 +15400,9 @@
       "subcategory": "general",
       "is_static": false,
       "notes": "Career total; grows for active riders",
-      "description": "Huub Duijn has started in a total number of 203 different races. He stays ahead of Reinier Honig (192) and Davide Rebellin (192). There are 129 riders that started in more than 150 races.",
+      "description": "Huub Duijn has started in a total number of 203 different races. He stays ahead of Davide Rebellin (192) and Reinier Honig (192). There are 129 riders that started in more than 150 races.",
       "url": "https://www.procyclingstats.com/statistics/riders/most-races-started",
-      "fetched_at": "2026-11-23T19:30:00.274469+00:00",
+      "fetched_at": "2026-11-30T20:32:05.565635+00:00",
       "row_count": 100,
       "rows": [
         {
@@ -15401,15 +15415,15 @@
         {
           "pos": 2,
           "type": "rider",
-          "slug": "reinier-honig",
-          "name": "HONIG Reinier",
+          "slug": "davide-rebellin",
+          "name": "REBELLIN Davide",
           "number_of_different_races": "192"
         },
         {
           "pos": 3,
           "type": "rider",
-          "slug": "davide-rebellin",
-          "name": "REBELLIN Davide",
+          "slug": "reinier-honig",
+          "name": "HONIG Reinier",
           "number_of_different_races": "192"
         },
         {
@@ -15464,22 +15478,22 @@
         {
           "pos": 11,
           "type": "rider",
-          "slug": "andrea-pasqualon",
-          "name": "PASQUALON Andrea",
-          "number_of_different_races": "176"
-        },
-        {
-          "pos": 12,
-          "type": "rider",
           "slug": "boy-van-poppel",
           "name": "VAN POPPEL Boy",
           "number_of_different_races": "176"
         },
         {
-          "pos": 13,
+          "pos": 12,
           "type": "rider",
           "slug": "kevyn-ista",
           "name": "ISTA Kevyn",
+          "number_of_different_races": "176"
+        },
+        {
+          "pos": 13,
+          "type": "rider",
+          "slug": "andrea-pasqualon",
+          "name": "PASQUALON Andrea",
           "number_of_different_races": "176"
         },
         {
@@ -15513,29 +15527,29 @@
         {
           "pos": 18,
           "type": "rider",
-          "slug": "krists-neilands",
-          "name": "NEILANDS Krists",
-          "number_of_different_races": "171"
-        },
-        {
-          "pos": 19,
-          "type": "rider",
           "slug": "maciej-paterski",
           "name": "PATERSKI Maciej",
           "number_of_different_races": "171"
         },
         {
+          "pos": 19,
+          "type": "rider",
+          "slug": "krists-neilands",
+          "name": "NEILANDS Krists",
+          "number_of_different_races": "171"
+        },
+        {
           "pos": 20,
           "type": "rider",
-          "slug": "jenthe-biermans",
-          "name": "BIERMANS Jenthe",
+          "slug": "guillaume-boivin",
+          "name": "BOIVIN Guillaume",
           "number_of_different_races": "171"
         },
         {
           "pos": 21,
           "type": "rider",
-          "slug": "guillaume-boivin",
-          "name": "BOIVIN Guillaume",
+          "slug": "jenthe-biermans",
+          "name": "BIERMANS Jenthe",
           "number_of_different_races": "171"
         },
         {
@@ -15548,29 +15562,29 @@
         {
           "pos": 23,
           "type": "rider",
-          "slug": "oscar-riesebeek",
-          "name": "RIESEBEEK Oscar",
-          "number_of_different_races": "170"
-        },
-        {
-          "pos": 24,
-          "type": "rider",
           "slug": "wesley-kreder",
           "name": "KREDER Wesley",
           "number_of_different_races": "170"
         },
         {
-          "pos": 25,
+          "pos": 24,
           "type": "rider",
           "slug": "dennis-van-winden",
           "name": "VAN WINDEN Dennis",
           "number_of_different_races": "170"
         },
         {
-          "pos": 26,
+          "pos": 25,
           "type": "rider",
           "slug": "sergey-firsanov",
           "name": "FIRSANOV Sergei",
+          "number_of_different_races": "170"
+        },
+        {
+          "pos": 26,
+          "type": "rider",
+          "slug": "oscar-riesebeek",
+          "name": "RIESEBEEK Oscar",
           "number_of_different_races": "170"
         },
         {
@@ -15590,22 +15604,22 @@
         {
           "pos": 29,
           "type": "rider",
-          "slug": "johnny-hoogerland",
-          "name": "HOOGERLAND Johnny",
+          "slug": "nikolay-trusov",
+          "name": "TRUSOV Nikolay",
           "number_of_different_races": "168"
         },
         {
           "pos": 30,
           "type": "rider",
-          "slug": "simon-pellaud",
-          "name": "PELLAUD Simon",
+          "slug": "johnny-hoogerland",
+          "name": "HOOGERLAND Johnny",
           "number_of_different_races": "168"
         },
         {
           "pos": 31,
           "type": "rider",
-          "slug": "nikolay-trusov",
-          "name": "TRUSOV Nikolay",
+          "slug": "simon-pellaud",
+          "name": "PELLAUD Simon",
           "number_of_different_races": "168"
         },
         {
@@ -15632,36 +15646,36 @@
         {
           "pos": 35,
           "type": "rider",
-          "slug": "mihkel-raim",
-          "name": "RÄIM Mihkel",
+          "slug": "stefan-schumacher",
+          "name": "SCHUMACHER Stefan",
           "number_of_different_races": "166"
         },
         {
           "pos": 36,
-          "type": "rider",
-          "slug": "branislau-samoilau",
-          "name": "SAMOILAU Branislau",
-          "number_of_different_races": "166"
-        },
-        {
-          "pos": 37,
           "type": "rider",
           "slug": "andrei-solomennikov",
           "name": "SOLOMENNIKOV Andrei",
           "number_of_different_races": "166"
         },
         {
-          "pos": 38,
+          "pos": 37,
           "type": "rider",
           "slug": "yukiya-arashiro",
           "name": "ARASHIRO Yukiya",
           "number_of_different_races": "166"
         },
         {
+          "pos": 38,
+          "type": "rider",
+          "slug": "branislau-samoilau",
+          "name": "SAMOILAU Branislau",
+          "number_of_different_races": "166"
+        },
+        {
           "pos": 39,
           "type": "rider",
-          "slug": "stefan-schumacher",
-          "name": "SCHUMACHER Stefan",
+          "slug": "mihkel-raim",
+          "name": "RÄIM Mihkel",
           "number_of_different_races": "166"
         },
         {
@@ -15681,8 +15695,8 @@
         {
           "pos": 42,
           "type": "rider",
-          "slug": "nick-van-der-lijke",
-          "name": "VAN DER LIJKE Nick",
+          "slug": "artem-ovechkin",
+          "name": "OVECHKIN Artem",
           "number_of_different_races": "164"
         },
         {
@@ -15695,50 +15709,50 @@
         {
           "pos": 44,
           "type": "rider",
-          "slug": "pavel-kochetkov",
-          "name": "KOCHETKOV Pavel",
+          "slug": "christopher-juul-jensen",
+          "name": "JUUL-JENSEN Christopher",
           "number_of_different_races": "164"
         },
         {
           "pos": 45,
           "type": "rider",
-          "slug": "vitaliy-buts",
-          "name": "BUTS Vitaliy",
+          "slug": "pavel-kochetkov",
+          "name": "KOCHETKOV Pavel",
           "number_of_different_races": "164"
         },
         {
           "pos": 46,
-          "type": "rider",
-          "slug": "kristian-sbaragli",
-          "name": "SBARAGLI Kristian",
-          "number_of_different_races": "164"
-        },
-        {
-          "pos": 47,
           "type": "rider",
           "slug": "reinardt-janse-van-rensburg",
           "name": "JANSE VAN RENSBURG Reinardt",
           "number_of_different_races": "164"
         },
         {
+          "pos": 47,
+          "type": "rider",
+          "slug": "vitaliy-buts",
+          "name": "BUTS Vitaliy",
+          "number_of_different_races": "164"
+        },
+        {
           "pos": 48,
+          "type": "rider",
+          "slug": "nick-van-der-lijke",
+          "name": "VAN DER LIJKE Nick",
+          "number_of_different_races": "164"
+        },
+        {
+          "pos": 49,
           "type": "rider",
           "slug": "dimitri-peyskens",
           "name": "PEYSKENS Dimitri",
           "number_of_different_races": "164"
         },
         {
-          "pos": 49,
-          "type": "rider",
-          "slug": "christopher-juul-jensen",
-          "name": "JUUL-JENSEN Christopher",
-          "number_of_different_races": "164"
-        },
-        {
           "pos": 50,
           "type": "rider",
-          "slug": "artem-ovechkin",
-          "name": "OVECHKIN Artem",
+          "slug": "kristian-sbaragli",
+          "name": "SBARAGLI Kristian",
           "number_of_different_races": "164"
         },
         {
@@ -15751,50 +15765,50 @@
         {
           "pos": 52,
           "type": "rider",
-          "slug": "pieter-vanspeybrouck",
-          "name": "VANSPEYBROUCK Pieter",
-          "number_of_different_races": "163"
-        },
-        {
-          "pos": 53,
-          "type": "rider",
           "slug": "marc-de-maar",
           "name": "DE MAAR Marc",
           "number_of_different_races": "163"
         },
         {
-          "pos": 54,
-          "type": "rider",
-          "slug": "jetse-bol",
-          "name": "BOL Jetse",
-          "number_of_different_races": "163"
-        },
-        {
-          "pos": 55,
-          "type": "rider",
-          "slug": "loic-vliegen",
-          "name": "VLIEGEN Loïc",
-          "number_of_different_races": "163"
-        },
-        {
-          "pos": 56,
+          "pos": 53,
           "type": "rider",
           "slug": "tom-leezer",
           "name": "LEEZER Tom",
           "number_of_different_races": "163"
         },
         {
+          "pos": 54,
+          "type": "rider",
+          "slug": "loic-vliegen",
+          "name": "VLIEGEN Loïc",
+          "number_of_different_races": "163"
+        },
+        {
+          "pos": 55,
+          "type": "rider",
+          "slug": "jetse-bol",
+          "name": "BOL Jetse",
+          "number_of_different_races": "163"
+        },
+        {
+          "pos": 56,
+          "type": "rider",
+          "slug": "pieter-vanspeybrouck",
+          "name": "VANSPEYBROUCK Pieter",
+          "number_of_different_races": "163"
+        },
+        {
           "pos": 57,
           "type": "rider",
-          "slug": "jonas-koch",
-          "name": "KOCH Jonas",
+          "slug": "bert-jan-lindeman",
+          "name": "LINDEMAN Bert-Jan",
           "number_of_different_races": "162"
         },
         {
           "pos": 58,
           "type": "rider",
-          "slug": "bert-jan-lindeman",
-          "name": "LINDEMAN Bert-Jan",
+          "slug": "jonas-koch",
+          "name": "KOCH Jonas",
           "number_of_different_races": "162"
         },
         {
@@ -15807,15 +15821,15 @@
         {
           "pos": 60,
           "type": "rider",
-          "slug": "jaroslaw-marycz",
-          "name": "MARYCZ Jarosław",
+          "slug": "florian-senechal",
+          "name": "SÉNÉCHAL Florian",
           "number_of_different_races": "161"
         },
         {
           "pos": 61,
           "type": "rider",
-          "slug": "florian-senechal",
-          "name": "SÉNÉCHAL Florian",
+          "slug": "jaroslaw-marycz",
+          "name": "MARYCZ Jarosław",
           "number_of_different_races": "161"
         },
         {
@@ -15849,36 +15863,36 @@
         {
           "pos": 66,
           "type": "rider",
-          "slug": "dimitri-claeys",
-          "name": "CLAEYS Dimitri",
-          "number_of_different_races": "159"
-        },
-        {
-          "pos": 67,
-          "type": "rider",
-          "slug": "stijn-devolder",
-          "name": "DEVOLDER Stijn",
-          "number_of_different_races": "159"
-        },
-        {
-          "pos": 68,
-          "type": "rider",
           "slug": "martin-velits",
           "name": "VELITS Martin",
           "number_of_different_races": "159"
         },
         {
-          "pos": 69,
+          "pos": 67,
           "type": "rider",
           "slug": "sebastian-schonberger",
           "name": "SCHÖNBERGER Sebastian",
           "number_of_different_races": "159"
         },
         {
-          "pos": 70,
+          "pos": 68,
           "type": "rider",
           "slug": "simon-clarke",
           "name": "CLARKE Simon",
+          "number_of_different_races": "159"
+        },
+        {
+          "pos": 69,
+          "type": "rider",
+          "slug": "gijs-van-hoecke",
+          "name": "VAN HOECKE Gijs",
+          "number_of_different_races": "159"
+        },
+        {
+          "pos": 70,
+          "type": "rider",
+          "slug": "stijn-devolder",
+          "name": "DEVOLDER Stijn",
           "number_of_different_races": "159"
         },
         {
@@ -15891,8 +15905,8 @@
         {
           "pos": 72,
           "type": "rider",
-          "slug": "gijs-van-hoecke",
-          "name": "VAN HOECKE Gijs",
+          "slug": "dimitri-claeys",
+          "name": "CLAEYS Dimitri",
           "number_of_different_races": "159"
         },
         {
@@ -15905,29 +15919,29 @@
         {
           "pos": 74,
           "type": "rider",
-          "slug": "markus-hoelgaard",
-          "name": "HOELGAARD Markus",
-          "number_of_different_races": "158"
-        },
-        {
-          "pos": 75,
-          "type": "rider",
           "slug": "giovanni-visconti",
           "name": "VISCONTI Giovanni",
           "number_of_different_races": "158"
         },
         {
+          "pos": 75,
+          "type": "rider",
+          "slug": "daniel-mclay",
+          "name": "MCLAY Daniel",
+          "number_of_different_races": "158"
+        },
+        {
           "pos": 76,
           "type": "rider",
-          "slug": "serge-pauwels",
-          "name": "PAUWELS Serge",
+          "slug": "markus-hoelgaard",
+          "name": "HOELGAARD Markus",
           "number_of_different_races": "158"
         },
         {
           "pos": 77,
           "type": "rider",
-          "slug": "daniel-mclay",
-          "name": "MCLAY Daniel",
+          "slug": "serge-pauwels",
+          "name": "PAUWELS Serge",
           "number_of_different_races": "158"
         },
         {
@@ -15940,50 +15954,50 @@
         {
           "pos": 79,
           "type": "rider",
+          "slug": "aleksejs-saramotins",
+          "name": "SARAMOTINS Aleksejs",
+          "number_of_different_races": "157"
+        },
+        {
+          "pos": 80,
+          "type": "rider",
           "slug": "juraj-sagan",
           "name": "SAGAN Juraj",
           "number_of_different_races": "157"
         },
         {
-          "pos": 80,
+          "pos": 81,
           "type": "rider",
           "slug": "johan-coenen",
           "name": "COENEN Johan",
           "number_of_different_races": "157"
         },
         {
-          "pos": 81,
-          "type": "rider",
-          "slug": "cesare-benedetti",
-          "name": "BENEDETTI Cesare",
-          "number_of_different_races": "157"
-        },
-        {
           "pos": 82,
-          "type": "rider",
-          "slug": "martin-mortensen",
-          "name": "MORTENSEN Martin",
-          "number_of_different_races": "157"
-        },
-        {
-          "pos": 83,
-          "type": "rider",
-          "slug": "filippo-pozzato",
-          "name": "POZZATO Filippo",
-          "number_of_different_races": "157"
-        },
-        {
-          "pos": 84,
           "type": "rider",
           "slug": "lars-boom",
           "name": "BOOM Lars",
           "number_of_different_races": "157"
         },
         {
+          "pos": 83,
+          "type": "rider",
+          "slug": "martin-mortensen",
+          "name": "MORTENSEN Martin",
+          "number_of_different_races": "157"
+        },
+        {
+          "pos": 84,
+          "type": "rider",
+          "slug": "filippo-pozzato",
+          "name": "POZZATO Filippo",
+          "number_of_different_races": "157"
+        },
+        {
           "pos": 85,
           "type": "rider",
-          "slug": "aleksejs-saramotins",
-          "name": "SARAMOTINS Aleksejs",
+          "slug": "cesare-benedetti",
+          "name": "BENEDETTI Cesare",
           "number_of_different_races": "157"
         },
         {
@@ -16003,36 +16017,36 @@
         {
           "pos": 88,
           "type": "rider",
-          "slug": "anthony-delaplace",
-          "name": "DELAPLACE Anthony",
-          "number_of_different_races": "155"
-        },
-        {
-          "pos": 89,
-          "type": "rider",
-          "slug": "eduard-prades",
-          "name": "PRADES Eduard",
-          "number_of_different_races": "155"
-        },
-        {
-          "pos": 90,
-          "type": "rider",
           "slug": "elmar-reinders",
           "name": "REINDERS Elmar",
           "number_of_different_races": "155"
         },
         {
-          "pos": 91,
+          "pos": 89,
+          "type": "rider",
+          "slug": "anthony-delaplace",
+          "name": "DELAPLACE Anthony",
+          "number_of_different_races": "155"
+        },
+        {
+          "pos": 90,
           "type": "rider",
           "slug": "otto-vergaerde",
           "name": "VERGAERDE Otto",
           "number_of_different_races": "155"
         },
         {
-          "pos": 92,
+          "pos": 91,
           "type": "rider",
           "slug": "jan-tratnik",
           "name": "TRATNIK Jan",
+          "number_of_different_races": "155"
+        },
+        {
+          "pos": 92,
+          "type": "rider",
+          "slug": "xandro-meurisse",
+          "name": "MEURISSE Xandro",
           "number_of_different_races": "155"
         },
         {
@@ -16045,15 +16059,15 @@
         {
           "pos": 94,
           "type": "rider",
-          "slug": "xandro-meurisse",
-          "name": "MEURISSE Xandro",
+          "slug": "eduard-prades",
+          "name": "PRADES Eduard",
           "number_of_different_races": "155"
         },
         {
           "pos": 95,
           "type": "rider",
-          "slug": "matthew-brammeier",
-          "name": "BRAMMEIER Matt",
+          "slug": "jaco-venter",
+          "name": "VENTER Jaco",
           "number_of_different_races": "154"
         },
         {
@@ -16066,29 +16080,29 @@
         {
           "pos": 97,
           "type": "rider",
-          "slug": "jaco-venter",
-          "name": "VENTER Jaco",
+          "slug": "staf-scheirlinckx",
+          "name": "SCHEIRLINCKX Staf",
           "number_of_different_races": "154"
         },
         {
           "pos": 98,
+          "type": "rider",
+          "slug": "matthew-brammeier",
+          "name": "BRAMMEIER Matt",
+          "number_of_different_races": "154"
+        },
+        {
+          "pos": 99,
           "type": "rider",
           "slug": "alexis-guerin",
           "name": "GUERIN Alexis",
           "number_of_different_races": "154"
         },
         {
-          "pos": 99,
+          "pos": 100,
           "type": "rider",
           "slug": "philippe-gilbert",
           "name": "GILBERT Philippe",
-          "number_of_different_races": "154"
-        },
-        {
-          "pos": 100,
-          "type": "rider",
-          "slug": "nico-sijmens",
-          "name": "SIJMENS Nico",
           "number_of_different_races": "154"
         }
       ]
@@ -16101,7 +16115,7 @@
       "notes": "Career total",
       "description": "Briek Schotte has competed 20 times in Ronde van Vlaanderen ME, which is the most starts in a WorldTour level race.",
       "url": "https://www.procyclingstats.com/statistics/riders/most-competed-in-one-race",
-      "fetched_at": "2026-11-23T19:30:07.618990+00:00",
+      "fetched_at": "2026-11-30T20:32:12.968544+00:00",
       "row_count": 50,
       "rows": [
         {
@@ -16131,29 +16145,13 @@
         {
           "pos": 4,
           "type": "rider",
-          "slug": "rui-miguel-sousa-barbosa",
-          "name": "SOUSA Rui",
-          "race": "Volta a Portugal em Bicicleta",
+          "slug": "michael-morkov",
+          "name": "MØRKØV Michael",
+          "race": "National Championships Denmark ME - Road Race",
           "starts": "19"
         },
         {
           "pos": 5,
-          "type": "rider",
-          "slug": "stefan-poll",
-          "name": "PÖLL Stefan",
-          "race": "National Championships Austria ME - Road Race",
-          "starts": "19"
-        },
-        {
-          "pos": 6,
-          "type": "rider",
-          "slug": "hafsteinn-aegir-geirsson",
-          "name": "GEIRSSON Hafsteinn Ægir",
-          "race": "National Championships Iceland ME - Road Race",
-          "starts": "19"
-        },
-        {
-          "pos": 7,
           "type": "rider",
           "slug": "alexander-kristoff",
           "name": "KRISTOFF Alexander",
@@ -16161,15 +16159,15 @@
           "starts": "19"
         },
         {
-          "pos": 8,
+          "pos": 6,
           "type": "rider",
-          "slug": "michael-morkov",
-          "name": "MØRKØV Michael",
-          "race": "National Championships Denmark ME - Road Race",
+          "slug": "stefan-poll",
+          "name": "PÖLL Stefan",
+          "race": "National Championships Austria ME - Road Race",
           "starts": "19"
         },
         {
-          "pos": 9,
+          "pos": 7,
           "type": "rider",
           "slug": "matti-helminen",
           "name": "HELMINEN Matti",
@@ -16177,19 +16175,35 @@
           "starts": "19"
         },
         {
+          "pos": 8,
+          "type": "rider",
+          "slug": "hafsteinn-aegir-geirsson",
+          "name": "GEIRSSON Hafsteinn Ægir",
+          "race": "National Championships Iceland ME - Road Race",
+          "starts": "19"
+        },
+        {
+          "pos": 9,
+          "type": "rider",
+          "slug": "rui-miguel-sousa-barbosa",
+          "name": "SOUSA Rui",
+          "race": "Volta a Portugal em Bicicleta",
+          "starts": "19"
+        },
+        {
           "pos": 10,
           "type": "rider",
-          "slug": "stijn-devolder",
-          "name": "DEVOLDER Stijn",
-          "race": "Dwars door Vlaanderen",
+          "slug": "wladimiro-panizza",
+          "name": "PANIZZA Wladimiro",
+          "race": "Giro d'Italia",
           "starts": "18"
         },
         {
           "pos": 11,
           "type": "rider",
-          "slug": "virgilio-santos",
-          "name": "DOS SANTOS Virgílio Martins",
-          "race": "Volta a Portugal em Bicicleta",
+          "slug": "wladimiro-panizza",
+          "name": "PANIZZA Wladimiro",
+          "race": "Milano-Sanremo",
           "starts": "18"
         },
         {
@@ -16197,43 +16211,35 @@
           "type": "rider",
           "slug": "domenico-pozzovivo",
           "name": "POZZOVIVO Domenico",
-          "race": "Giro dell'Emilia",
+          "race": "Giro d'Italia",
           "starts": "18"
         },
         {
           "pos": 13,
           "type": "rider",
-          "slug": "francisco-mancebo",
-          "name": "MANCEBO Francisco",
-          "race": "National Championships Spain ME - Road Race",
+          "slug": "sylvain-chavanel",
+          "name": "CHAVANEL Sylvain",
+          "race": "Tour de France",
           "starts": "18"
         },
         {
           "pos": 14,
           "type": "rider",
-          "slug": "domenico-pozzovivo",
-          "name": "POZZOVIVO Domenico",
-          "race": "Giro d'Italia",
+          "slug": "sylvain-chavanel",
+          "name": "CHAVANEL Sylvain",
+          "race": "Paris - Nice",
           "starts": "18"
         },
         {
           "pos": 15,
           "type": "rider",
-          "slug": "alejandro-marque",
-          "name": "MARQUE Alejandro Manuel",
-          "race": "Volta a Portugal em Bicicleta",
+          "slug": "domenico-pozzovivo",
+          "name": "POZZOVIVO Domenico",
+          "race": "Giro dell'Emilia",
           "starts": "18"
         },
         {
           "pos": 16,
-          "type": "rider",
-          "slug": "celio-sousa",
-          "name": "SOUSA ALVES Célio Cristiano",
-          "race": "Volta a Portugal em Bicicleta",
-          "starts": "18"
-        },
-        {
-          "pos": 17,
           "type": "rider",
           "slug": "stijn-devolder",
           "name": "DEVOLDER Stijn",
@@ -16241,63 +16247,23 @@
           "starts": "18"
         },
         {
+          "pos": 17,
+          "type": "rider",
+          "slug": "stijn-devolder",
+          "name": "DEVOLDER Stijn",
+          "race": "Dwars door Vlaanderen",
+          "starts": "18"
+        },
+        {
           "pos": 18,
           "type": "rider",
-          "slug": "wladimiro-panizza",
-          "name": "PANIZZA Wladimiro",
-          "race": "Giro d'Italia",
+          "slug": "celio-sousa",
+          "name": "SOUSA ALVES Célio Cristiano",
+          "race": "Volta a Portugal em Bicicleta",
           "starts": "18"
         },
         {
           "pos": 19,
-          "type": "rider",
-          "slug": "bauke-mollema",
-          "name": "MOLLEMA Bauke",
-          "race": "Giro di Lombardia",
-          "starts": "18"
-        },
-        {
-          "pos": 20,
-          "type": "rider",
-          "slug": "wladimiro-panizza",
-          "name": "PANIZZA Wladimiro",
-          "race": "Milano-Sanremo",
-          "starts": "18"
-        },
-        {
-          "pos": 21,
-          "type": "rider",
-          "slug": "svein-tuft",
-          "name": "TUFT Svein",
-          "race": "National Championships Canada - ITT",
-          "starts": "18"
-        },
-        {
-          "pos": 22,
-          "type": "rider",
-          "slug": "raymond-poulidor",
-          "name": "POULIDOR Raymond",
-          "race": "World Championships ME - Road Race",
-          "starts": "18"
-        },
-        {
-          "pos": 23,
-          "type": "rider",
-          "slug": "sylvain-chavanel",
-          "name": "CHAVANEL Sylvain",
-          "race": "Paris - Nice",
-          "starts": "18"
-        },
-        {
-          "pos": 24,
-          "type": "rider",
-          "slug": "raymond-poulidor",
-          "name": "POULIDOR Raymond",
-          "race": "Paris - Nice",
-          "starts": "18"
-        },
-        {
-          "pos": 25,
           "type": "rider",
           "slug": "philippe-gilbert",
           "name": "GILBERT Philippe",
@@ -16305,7 +16271,15 @@
           "starts": "18"
         },
         {
-          "pos": 26,
+          "pos": 20,
+          "type": "rider",
+          "slug": "francisco-mancebo",
+          "name": "MANCEBO Francisco",
+          "race": "National Championships Spain ME - Road Race",
+          "starts": "18"
+        },
+        {
+          "pos": 21,
           "type": "rider",
           "slug": "philippe-gilbert",
           "name": "GILBERT Philippe",
@@ -16313,31 +16287,63 @@
           "starts": "18"
         },
         {
+          "pos": 22,
+          "type": "rider",
+          "slug": "svein-tuft",
+          "name": "TUFT Svein",
+          "race": "National Championships Canada - ITT",
+          "starts": "18"
+        },
+        {
+          "pos": 23,
+          "type": "rider",
+          "slug": "raymond-poulidor",
+          "name": "POULIDOR Raymond",
+          "race": "World Championships ME - Road Race",
+          "starts": "18"
+        },
+        {
+          "pos": 24,
+          "type": "rider",
+          "slug": "bauke-mollema",
+          "name": "MOLLEMA Bauke",
+          "race": "Giro di Lombardia",
+          "starts": "18"
+        },
+        {
+          "pos": 25,
+          "type": "rider",
+          "slug": "alejandro-marque",
+          "name": "MARQUE Alejandro Manuel",
+          "race": "Volta a Portugal em Bicicleta",
+          "starts": "18"
+        },
+        {
+          "pos": 26,
+          "type": "rider",
+          "slug": "virgilio-santos",
+          "name": "DOS SANTOS Virgílio Martins",
+          "race": "Volta a Portugal em Bicicleta",
+          "starts": "18"
+        },
+        {
           "pos": 27,
           "type": "rider",
-          "slug": "davide-rebellin",
-          "name": "REBELLIN Davide",
-          "race": "Amstel Gold Race",
+          "slug": "raymond-poulidor",
+          "name": "POULIDOR Raymond",
+          "race": "Paris - Nice",
           "starts": "18"
         },
         {
           "pos": 28,
           "type": "rider",
-          "slug": "sylvain-chavanel",
-          "name": "CHAVANEL Sylvain",
-          "race": "Tour de France",
-          "starts": "18"
-        },
-        {
-          "pos": 29,
-          "type": "rider",
-          "slug": "stuart-o-grady",
-          "name": "O'GRADY Stuart",
+          "slug": "george-hincapie",
+          "name": "HINCAPIE George",
           "race": "Tour de France",
           "starts": "17"
         },
         {
-          "pos": 30,
+          "pos": 29,
           "type": "rider",
           "slug": "jens-voigt",
           "name": "VOIGT Jens",
@@ -16345,15 +16351,7 @@
           "starts": "17"
         },
         {
-          "pos": 31,
-          "type": "rider",
-          "slug": "michael-schar",
-          "name": "SCHÄR Michael",
-          "race": "National Championships Switzerland ME - Road Race",
-          "starts": "17"
-        },
-        {
-          "pos": 32,
+          "pos": 30,
           "type": "rider",
           "slug": "riccardo-zoidl",
           "name": "ZOIDL Riccardo",
@@ -16361,31 +16359,31 @@
           "starts": "17"
         },
         {
-          "pos": 33,
+          "pos": 31,
           "type": "rider",
-          "slug": "imanol-erviti",
-          "name": "ERVITI Imanol",
+          "slug": "johan-museeuw",
+          "name": "MUSEEUW Johan",
+          "race": "E3 Prijs Vlaanderen",
+          "starts": "17"
+        },
+        {
+          "pos": 32,
+          "type": "rider",
+          "slug": "mathew-hayman",
+          "name": "HAYMAN Mathew",
           "race": "Paris - Roubaix",
           "starts": "17"
         },
         {
+          "pos": 33,
+          "type": "rider",
+          "slug": "joaquim-sampaio",
+          "name": "SAMPAIO Joaquim Alberto Campos",
+          "race": "Volta a Portugal em Bicicleta",
+          "starts": "17"
+        },
+        {
           "pos": 34,
-          "type": "rider",
-          "slug": "haimar-zubeldia",
-          "name": "ZUBELDIA Haimar",
-          "race": "Clasica Ciclista San Sebastian",
-          "starts": "17"
-        },
-        {
-          "pos": 35,
-          "type": "rider",
-          "slug": "servais-knaven",
-          "name": "KNAVEN Servais",
-          "race": "Gent - Wevelgem",
-          "starts": "17"
-        },
-        {
-          "pos": 36,
           "type": "rider",
           "slug": "domenico-pozzovivo",
           "name": "POZZOVIVO Domenico",
@@ -16393,47 +16391,7 @@
           "starts": "17"
         },
         {
-          "pos": 37,
-          "type": "rider",
-          "slug": "azzedine-lagab",
-          "name": "LAGAB Azzedine",
-          "race": "National Championships Algeria ME - ITT",
-          "starts": "17"
-        },
-        {
-          "pos": 38,
-          "type": "rider",
-          "slug": "george-hincapie",
-          "name": "HINCAPIE George",
-          "race": "Paris - Roubaix",
-          "starts": "17"
-        },
-        {
-          "pos": 39,
-          "type": "rider",
-          "slug": "michael-albasini",
-          "name": "ALBASINI Michael",
-          "race": "National Championships Switzerland ME - Road Race",
-          "starts": "17"
-        },
-        {
-          "pos": 40,
-          "type": "rider",
-          "slug": "servais-knaven",
-          "name": "KNAVEN Servais",
-          "race": "Dwars door Vlaanderen",
-          "starts": "17"
-        },
-        {
-          "pos": 41,
-          "type": "rider",
-          "slug": "joop-zoetemelk",
-          "name": "ZOETEMELK Joop",
-          "race": "World Championships ME - Road Race",
-          "starts": "17"
-        },
-        {
-          "pos": 42,
+          "pos": 35,
           "type": "rider",
           "slug": "mikko-kejo",
           "name": "KEJO Mikko",
@@ -16441,15 +16399,79 @@
           "starts": "17"
         },
         {
+          "pos": 36,
+          "type": "rider",
+          "slug": "philippe-gilbert",
+          "name": "GILBERT Philippe",
+          "race": "Liège - Bastogne - Liège",
+          "starts": "17"
+        },
+        {
+          "pos": 37,
+          "type": "rider",
+          "slug": "matteo-tosatto",
+          "name": "TOSATTO Matteo",
+          "race": "Milano-Sanremo",
+          "starts": "17"
+        },
+        {
+          "pos": 38,
+          "type": "rider",
+          "slug": "george-hincapie",
+          "name": "HINCAPIE George",
+          "race": "Ronde van Vlaanderen / Tour des Flandres ME",
+          "starts": "17"
+        },
+        {
+          "pos": 39,
+          "type": "rider",
+          "slug": "greg-van-avermaet",
+          "name": "VAN AVERMAET Greg",
+          "race": "National Championships Belgium ME - Road Race",
+          "starts": "17"
+        },
+        {
+          "pos": 40,
+          "type": "rider",
+          "slug": "servais-knaven",
+          "name": "KNAVEN Servais",
+          "race": "Gent - Wevelgem",
+          "starts": "17"
+        },
+        {
+          "pos": 41,
+          "type": "rider",
+          "slug": "hans-junkermann",
+          "name": "JUNKERMANN Hans",
+          "race": "World Championships ME - Road Race",
+          "starts": "17"
+        },
+        {
+          "pos": 42,
+          "type": "rider",
+          "slug": "tiago-machado",
+          "name": "MACHADO Tiago",
+          "race": "Volta ao Algarve",
+          "starts": "17"
+        },
+        {
           "pos": 43,
           "type": "rider",
-          "slug": "martin-elmiger",
-          "name": "ELMIGER Martin",
-          "race": "National Championships Switzerland ME - Road Race",
+          "slug": "stuart-o-grady",
+          "name": "O'GRADY Stuart",
+          "race": "Tour de France",
           "starts": "17"
         },
         {
           "pos": 44,
+          "type": "rider",
+          "slug": "marek-rutkiewicz",
+          "name": "RUTKIEWICZ Marek",
+          "race": "Tour de Pologne",
+          "starts": "17"
+        },
+        {
+          "pos": 45,
           "type": "rider",
           "slug": "frederic-guesdon",
           "name": "GUESDON Frédéric",
@@ -16457,27 +16479,19 @@
           "starts": "17"
         },
         {
-          "pos": 45,
-          "type": "rider",
-          "slug": "gianni-faresin",
-          "name": "FARESIN Gianni",
-          "race": "Giro di Lombardia",
-          "starts": "17"
-        },
-        {
           "pos": 46,
           "type": "rider",
-          "slug": "pierino-gavazzi",
-          "name": "GAVAZZI Pierino",
-          "race": "Giro d'Italia",
+          "slug": "michael-schar",
+          "name": "SCHÄR Michael",
+          "race": "National Championships Switzerland ME - Road Race",
           "starts": "17"
         },
         {
           "pos": 47,
           "type": "rider",
-          "slug": "george-hincapie",
-          "name": "HINCAPIE George",
-          "race": "Ronde van Vlaanderen / Tour des Flandres ME",
+          "slug": "azzedine-lagab",
+          "name": "LAGAB Azzedine",
+          "race": "National Championships Algeria ME - ITT",
           "starts": "17"
         },
         {
@@ -16491,17 +16505,17 @@
         {
           "pos": 49,
           "type": "rider",
-          "slug": "stijn-devolder",
-          "name": "DEVOLDER Stijn",
-          "race": "E3 Prijs Vlaanderen",
+          "slug": "michael-albasini",
+          "name": "ALBASINI Michael",
+          "race": "National Championships Switzerland ME - Road Race",
           "starts": "17"
         },
         {
           "pos": 50,
           "type": "rider",
-          "slug": "mario-cipollini",
-          "name": "CIPOLLINI Mario",
-          "race": "Milano-Sanremo",
+          "slug": "haimar-zubeldia",
+          "name": "ZUBELDIA Haimar",
+          "race": "Clasica Ciclista San Sebastian",
           "starts": "17"
         }
       ]
@@ -16514,9 +16528,23 @@
       "notes": "Updated as riders pass away",
       "description": "Overview of former professional riders that passed away.",
       "url": "https://www.procyclingstats.com/statistics/riders/recently-passed-away",
-      "fetched_at": "2026-11-23T19:30:18.266837+00:00",
+      "fetched_at": "2026-11-30T20:32:23.617632+00:00",
       "row_count": 50,
       "rows": [
+        {
+          "date": "2026-11-23",
+          "type": "rider",
+          "slug": "roger-adelisse",
+          "name": "ADELISSE Roger",
+          "age": "87"
+        },
+        {
+          "date": "2026-11-23",
+          "type": "rider",
+          "slug": "gilbert-bauvin",
+          "name": "BAUVIN Gilbert",
+          "age": "99"
+        },
         {
           "date": "2026-11-19",
           "type": "rider",
@@ -16793,16 +16821,16 @@
         {
           "date": "2026-08-19",
           "type": "rider",
-          "slug": "haylan-engdahl",
-          "name": "ENGDAHL Haylan",
-          "age": ""
+          "slug": "thomas-freienstein",
+          "name": "FREIENSTEIN Thomas",
+          "age": "66"
         },
         {
           "date": "2026-08-19",
           "type": "rider",
-          "slug": "thomas-freienstein",
-          "name": "FREIENSTEIN Thomas",
-          "age": "66"
+          "slug": "haylan-engdahl",
+          "name": "ENGDAHL Haylan",
+          "age": ""
         },
         {
           "date": "2026-08-14",
@@ -16852,20 +16880,6 @@
           "slug": "manuel-martin",
           "name": "MARTÍN Manuel",
           "age": "95"
-        },
-        {
-          "date": "2026-07-30",
-          "type": "rider",
-          "slug": "noa-borochovitch",
-          "name": "BOROCHOVITCH Noa",
-          "age": "30"
-        },
-        {
-          "date": "2026-07-30",
-          "type": "rider",
-          "slug": "honorio-rua",
-          "name": "RÚA Honorio",
-          "age": "91"
         }
       ]
     },
@@ -16877,7 +16891,7 @@
       "notes": "Past seasons frozen; current season grows",
       "description": "The youngest winner in the WorldTour in 2026 was in Itzulia Basque Country | Stage 1 (ITT) at age 19y + 194d. Runner-up is in La Vuelta Ciclista a España | Stage 12 and in Tour Down Under | Stage 5.",
       "url": "https://www.procyclingstats.com/statistics/riders/youngest-winners-per-season",
-      "fetched_at": "2026-11-23T19:30:23.522182+00:00",
+      "fetched_at": "2026-11-30T20:32:28.860137+00:00",
       "row_count": 20,
       "rows": [
         {
@@ -17070,7 +17084,7 @@
       "notes": "Career total; grows",
       "description": "In season 2026 Alexys Brunel had 17 DNFs or did not finishes. The woman with the most DNFs was Georgia Gardiner with 12 DNFs to her name.",
       "url": "https://www.procyclingstats.com/statistics/riders/most-dnf",
-      "fetched_at": "2026-11-23T19:30:34.116994+00:00",
+      "fetched_at": "2026-11-30T20:32:39.527980+00:00",
       "row_count": 50,
       "rows": [
         {
@@ -18346,7 +18360,7 @@
       "notes": "Streak; changes each race",
       "description": "Romain Grégoire has done 239 days of racing since his last DNF (Did Not Finish). He is followed by Mike Teunissen (237) and Dorian Godon (236).",
       "url": "https://www.procyclingstats.com/statistics/riders/longest-without-dnf",
-      "fetched_at": "2026-11-23T19:30:55.883081+00:00",
+      "fetched_at": "2026-11-30T20:33:00.544945+00:00",
       "row_count": 50,
       "rows": [
         {
@@ -18809,7 +18823,7 @@
       "notes": "Updated after each ruling",
       "description": "Tomas Contte has accumulated 100 penalty points in 2026.",
       "url": "https://www.procyclingstats.com/statistics/riders/penalty-points-ranking",
-      "fetched_at": "2026-11-23T19:31:06.513989+00:00",
+      "fetched_at": "2026-11-30T20:33:11.045289+00:00",
       "row_count": 40,
       "rows": [
         {
@@ -19102,7 +19116,7 @@
       "notes": "Updated after each ruling",
       "description": "In 2025 it was Lidl - Trek with 200 penalty points who had the most points subtracted, before Team Visma | Lease a Bike (185) and Red Bull - BORA - hansgrohe (150).",
       "url": "https://www.procyclingstats.com/statistics/riders/penalty-points-ranking-teams",
-      "fetched_at": "2026-11-23T19:31:11.777180+00:00",
+      "fetched_at": "2026-11-30T20:33:16.289998+00:00",
       "row_count": 25,
       "rows": [
         {
@@ -19290,9 +19304,217 @@
       "notes": "Current U23 cohort",
       "description": "In 2026 16.0 percent of the total points were scored by riders under 23, compared to around 5% in the early 2000s.",
       "url": "https://www.procyclingstats.com/statistics/riders/points-scored-by-riders-u23",
-      "fetched_at": "2026-11-23T19:31:27.757623+00:00",
-      "row_count": 26,
+      "fetched_at": "2026-11-30T20:33:32.395639+00:00",
+      "row_count": 52,
       "rows": [
+        {
+          "pos": 2001,
+          "type": "other",
+          "slug": "",
+          "name": "190796",
+          "points_by_u23": "5664",
+          "of_total_points": "3.0"
+        },
+        {
+          "pos": 2002,
+          "type": "other",
+          "slug": "",
+          "name": "194036",
+          "points_by_u23": "9169",
+          "of_total_points": "4.7"
+        },
+        {
+          "pos": 2003,
+          "type": "other",
+          "slug": "",
+          "name": "193091",
+          "points_by_u23": "9659",
+          "of_total_points": "5.0"
+        },
+        {
+          "pos": 2004,
+          "type": "other",
+          "slug": "",
+          "name": "201221",
+          "points_by_u23": "9848",
+          "of_total_points": "4.9"
+        },
+        {
+          "pos": 2005,
+          "type": "other",
+          "slug": "",
+          "name": "202077",
+          "points_by_u23": "14378",
+          "of_total_points": "7.1"
+        },
+        {
+          "pos": 2006,
+          "type": "other",
+          "slug": "",
+          "name": "205567",
+          "points_by_u23": "13579",
+          "of_total_points": "6.6"
+        },
+        {
+          "pos": 2007,
+          "type": "other",
+          "slug": "",
+          "name": "208118",
+          "points_by_u23": "20148",
+          "of_total_points": "9.7"
+        },
+        {
+          "pos": 2008,
+          "type": "other",
+          "slug": "",
+          "name": "213948",
+          "points_by_u23": "18523",
+          "of_total_points": "8.7"
+        },
+        {
+          "pos": 2009,
+          "type": "other",
+          "slug": "",
+          "name": "197715",
+          "points_by_u23": "16006",
+          "of_total_points": "8.1"
+        },
+        {
+          "pos": 2010,
+          "type": "other",
+          "slug": "",
+          "name": "198055",
+          "points_by_u23": "14573",
+          "of_total_points": "7.4"
+        },
+        {
+          "pos": 2011,
+          "type": "other",
+          "slug": "",
+          "name": "214526",
+          "points_by_u23": "20189",
+          "of_total_points": "9.4"
+        },
+        {
+          "pos": 2012,
+          "type": "other",
+          "slug": "",
+          "name": "219919",
+          "points_by_u23": "23174",
+          "of_total_points": "10.5"
+        },
+        {
+          "pos": 2013,
+          "type": "other",
+          "slug": "",
+          "name": "211820",
+          "points_by_u23": "19247",
+          "of_total_points": "9.1"
+        },
+        {
+          "pos": 2014,
+          "type": "other",
+          "slug": "",
+          "name": "214751",
+          "points_by_u23": "18436",
+          "of_total_points": "8.6"
+        },
+        {
+          "pos": 2015,
+          "type": "other",
+          "slug": "",
+          "name": "223048",
+          "points_by_u23": "21020",
+          "of_total_points": "9.4"
+        },
+        {
+          "pos": 2016,
+          "type": "other",
+          "slug": "",
+          "name": "226448",
+          "points_by_u23": "20834",
+          "of_total_points": "9.2"
+        },
+        {
+          "pos": 2017,
+          "type": "other",
+          "slug": "",
+          "name": "240834",
+          "points_by_u23": "22952",
+          "of_total_points": "9.5"
+        },
+        {
+          "pos": 2018,
+          "type": "other",
+          "slug": "",
+          "name": "242244",
+          "points_by_u23": "22339",
+          "of_total_points": "9.2"
+        },
+        {
+          "pos": 2019,
+          "type": "other",
+          "slug": "",
+          "name": "244142",
+          "points_by_u23": "26269",
+          "of_total_points": "10.8"
+        },
+        {
+          "pos": 2020,
+          "type": "other",
+          "slug": "",
+          "name": "135818",
+          "points_by_u23": "14835",
+          "of_total_points": "10.9"
+        },
+        {
+          "pos": 2021,
+          "type": "other",
+          "slug": "",
+          "name": "196856",
+          "points_by_u23": "21412",
+          "of_total_points": "10.9"
+        },
+        {
+          "pos": 2022,
+          "type": "other",
+          "slug": "",
+          "name": "209459",
+          "points_by_u23": "28577",
+          "of_total_points": "13.6"
+        },
+        {
+          "pos": 2023,
+          "type": "other",
+          "slug": "",
+          "name": "231848",
+          "points_by_u23": "30774",
+          "of_total_points": "13.3"
+        },
+        {
+          "pos": 2024,
+          "type": "other",
+          "slug": "",
+          "name": "228418",
+          "points_by_u23": "34696",
+          "of_total_points": "15.2"
+        },
+        {
+          "pos": 2025,
+          "type": "other",
+          "slug": "",
+          "name": "228211",
+          "points_by_u23": "37695",
+          "of_total_points": "16.5"
+        },
+        {
+          "pos": 2026,
+          "type": "other",
+          "slug": "",
+          "name": "221613",
+          "points_by_u23": "35477",
+          "of_total_points": "16.0"
+        },
         {
           "pos": 2001,
           "type": "other",
@@ -19511,7 +19733,7 @@
       "notes": "Updates each season",
       "description": "Riders with their last season being their best season.",
       "url": "https://www.procyclingstats.com/statistics/riders/last-season-best-season",
-      "fetched_at": "2026-11-23T19:31:33.002743+00:00",
+      "fetched_at": "2026-11-30T20:33:37.541613+00:00",
       "row_count": 41,
       "rows": [
         {
@@ -19581,7 +19803,7 @@
           "pos": 2019,
           "type": "rider",
           "slug": "zakkari-dempster",
-          "name": "JOHN DEMPSTER Zakkari",
+          "name": "DEMPSTER Zakkari",
           "points": "153"
         },
         {
@@ -19811,8 +20033,8 @@
       "notes": "Current season; updates frequently",
       "description": "Full list of rider injuries in season 2026.",
       "url": "https://www.procyclingstats.com/statistics/riders/season-injuries",
-      "fetched_at": "2026-11-23T19:32:05.354143+00:00",
-      "row_count": 430,
+      "fetched_at": "2026-11-30T20:34:10.259172+00:00",
+      "row_count": 432,
       "rows": [
         {
           "pos": 1,
@@ -23215,6 +23437,22 @@
           "name": "DE BUYST Jasper",
           "rider": "DE BUYST Jasper",
           "val2": "Crash in Six Days of Ghent"
+        },
+        {
+          "pos": 431,
+          "type": "rider",
+          "slug": "witse-bertels",
+          "name": "BERTELS Witse",
+          "rider": "BERTELS Witse",
+          "val2": "Crash in the six days of Ghent"
+        },
+        {
+          "pos": 432,
+          "type": "rider",
+          "slug": "robrecht-viaene",
+          "name": "VIAENE Robrecht",
+          "rider": "VIAENE Robrecht",
+          "val2": "Crash during training"
         }
       ]
     },
@@ -23224,14 +23462,14 @@
       "subcategory": "injuries",
       "is_static": false,
       "notes": "Live; updates as riders return",
-      "description": "It has been 295 days since the injury of Knee injury, for Abdominal trauma,Fractured femur,Ruptured spleen it has been 286 days.",
+      "description": "It has been 302 days since the injury of Knee injury, for Abdominal trauma,Fractured femur,Ruptured spleen it has been 293 days.",
       "url": "https://www.procyclingstats.com/statistics/riders/not-back-in-action-after-injury",
-      "fetched_at": "2026-11-23T19:32:10.846175+00:00",
-      "row_count": 105,
+      "fetched_at": "2026-11-30T20:34:15.765788+00:00",
+      "row_count": 107,
       "rows": [
         {
           "date_of_injury": "2026-02-01",
-          "days_since_injury": "295",
+          "days_since_injury": "302",
           "type": "rider",
           "slug": "archie-ryan",
           "name": "RYAN Archie",
@@ -23239,7 +23477,7 @@
         },
         {
           "date_of_injury": "2026-02-10",
-          "days_since_injury": "286",
+          "days_since_injury": "293",
           "type": "rider",
           "slug": "damien-touze",
           "name": "TOUZÉ Damien",
@@ -23247,7 +23485,7 @@
         },
         {
           "date_of_injury": "2026-02-15",
-          "days_since_injury": "281",
+          "days_since_injury": "288",
           "type": "rider",
           "slug": "ivann-ravaleu",
           "name": "RAVALEU Ivann",
@@ -23255,7 +23493,7 @@
         },
         {
           "date_of_injury": "2026-03-02",
-          "days_since_injury": "266",
+          "days_since_injury": "273",
           "type": "rider",
           "slug": "libby-smithson",
           "name": "SMITHSON Libby",
@@ -23263,7 +23501,7 @@
         },
         {
           "date_of_injury": "2026-03-05",
-          "days_since_injury": "263",
+          "days_since_injury": "270",
           "type": "rider",
           "slug": "ander-ganzabal-bilbao",
           "name": "GANZABAL Ander",
@@ -23271,7 +23509,7 @@
         },
         {
           "date_of_injury": "2026-03-09",
-          "days_since_injury": "259",
+          "days_since_injury": "266",
           "type": "rider",
           "slug": "marc-cabedo",
           "name": "CABEDO Marc",
@@ -23279,7 +23517,7 @@
         },
         {
           "date_of_injury": "2026-03-31",
-          "days_since_injury": "237",
+          "days_since_injury": "244",
           "type": "rider",
           "slug": "jaume-guardeno",
           "name": "GUARDEÑO Jaume",
@@ -23287,7 +23525,7 @@
         },
         {
           "date_of_injury": "2026-04-12",
-          "days_since_injury": "225",
+          "days_since_injury": "232",
           "type": "rider",
           "slug": "kamilla-aasebo",
           "name": "AASEBØ Kamilla",
@@ -23295,7 +23533,7 @@
         },
         {
           "date_of_injury": "2026-04-30",
-          "days_since_injury": "207",
+          "days_since_injury": "214",
           "type": "rider",
           "slug": "harry-sweeny",
           "name": "SWEENY Harry",
@@ -23303,7 +23541,7 @@
         },
         {
           "date_of_injury": "2026-05-10",
-          "days_since_injury": "197",
+          "days_since_injury": "204",
           "type": "rider",
           "slug": "albert-withen-philipsen",
           "name": "WITHEN PHILIPSEN Albert",
@@ -23311,7 +23549,7 @@
         },
         {
           "date_of_injury": "2026-05-11",
-          "days_since_injury": "196",
+          "days_since_injury": "203",
           "type": "rider",
           "slug": "neve-bradbury",
           "name": "BRADBURY Neve",
@@ -23319,7 +23557,7 @@
         },
         {
           "date_of_injury": "2026-05-11",
-          "days_since_injury": "196",
+          "days_since_injury": "203",
           "type": "rider",
           "slug": "harry-hudson",
           "name": "HUDSON Harry",
@@ -23327,7 +23565,7 @@
         },
         {
           "date_of_injury": "2026-05-29",
-          "days_since_injury": "178",
+          "days_since_injury": "185",
           "type": "rider",
           "slug": "yoan-morin",
           "name": "MORIN Yoan",
@@ -23335,7 +23573,7 @@
         },
         {
           "date_of_injury": "2026-06-05",
-          "days_since_injury": "171",
+          "days_since_injury": "178",
           "type": "rider",
           "slug": "gonzalo-serrano",
           "name": "SERRANO Gonzalo",
@@ -23343,7 +23581,7 @@
         },
         {
           "date_of_injury": "2026-06-16",
-          "days_since_injury": "160",
+          "days_since_injury": "167",
           "type": "rider",
           "slug": "szymon-wozniak",
           "name": "WOŹNIAK Szymon",
@@ -23351,7 +23589,7 @@
         },
         {
           "date_of_injury": "2026-06-16",
-          "days_since_injury": "160",
+          "days_since_injury": "167",
           "type": "rider",
           "slug": "gustavo-romao",
           "name": "ROMÃO Gustavo",
@@ -23359,7 +23597,7 @@
         },
         {
           "date_of_injury": "2026-06-17",
-          "days_since_injury": "159",
+          "days_since_injury": "166",
           "type": "rider",
           "slug": "matthew-dinham",
           "name": "DINHAM Matthew",
@@ -23367,7 +23605,7 @@
         },
         {
           "date_of_injury": "2026-06-18",
-          "days_since_injury": "158",
+          "days_since_injury": "165",
           "type": "rider",
           "slug": "eduard-prades",
           "name": "PRADES Eduard",
@@ -23375,7 +23613,7 @@
         },
         {
           "date_of_injury": "2026-06-22",
-          "days_since_injury": "154",
+          "days_since_injury": "161",
           "type": "rider",
           "slug": "axel-zingle",
           "name": "ZINGLE Axel",
@@ -23383,7 +23621,7 @@
         },
         {
           "date_of_injury": "2026-06-27",
-          "days_since_injury": "149",
+          "days_since_injury": "156",
           "type": "rider",
           "slug": "mara-roldan",
           "name": "ROLDAN Mara",
@@ -23391,7 +23629,7 @@
         },
         {
           "date_of_injury": "2026-07-03",
-          "days_since_injury": "143",
+          "days_since_injury": "150",
           "type": "rider",
           "slug": "victor-martinez-garcia",
           "name": "MARTÍNEZ Victor",
@@ -23399,7 +23637,7 @@
         },
         {
           "date_of_injury": "2026-07-14",
-          "days_since_injury": "132",
+          "days_since_injury": "139",
           "type": "rider",
           "slug": "chris-harper",
           "name": "HARPER Chris",
@@ -23407,7 +23645,7 @@
         },
         {
           "date_of_injury": "2026-07-17",
-          "days_since_injury": "129",
+          "days_since_injury": "136",
           "type": "rider",
           "slug": "hugo-bartolini",
           "name": "BARTOLINI Hugo",
@@ -23415,7 +23653,7 @@
         },
         {
           "date_of_injury": "2026-07-18",
-          "days_since_injury": "128",
+          "days_since_injury": "135",
           "type": "rider",
           "slug": "matyas-bingler",
           "name": "BINGLER Matyas",
@@ -23423,7 +23661,7 @@
         },
         {
           "date_of_injury": "2026-07-19",
-          "days_since_injury": "127",
+          "days_since_injury": "134",
           "type": "rider",
           "slug": "jonas-vingegaard",
           "name": "VINGEGAARD Jonas",
@@ -23431,7 +23669,7 @@
         },
         {
           "date_of_injury": "2026-07-21",
-          "days_since_injury": "125",
+          "days_since_injury": "132",
           "type": "rider",
           "slug": "igor-bellido2",
           "name": "BELLIDO Igor",
@@ -23439,7 +23677,7 @@
         },
         {
           "date_of_injury": "2026-07-22",
-          "days_since_injury": "124",
+          "days_since_injury": "131",
           "type": "rider",
           "slug": "anna-kolyzhuk",
           "name": "KOLYZHUK Anna",
@@ -23447,7 +23685,7 @@
         },
         {
           "date_of_injury": "2026-07-24",
-          "days_since_injury": "122",
+          "days_since_injury": "129",
           "type": "rider",
           "slug": "tobias-lund-andresen",
           "name": "ANDRESEN Tobias Lund",
@@ -23455,7 +23693,7 @@
         },
         {
           "date_of_injury": "2026-07-26",
-          "days_since_injury": "120",
+          "days_since_injury": "127",
           "type": "rider",
           "slug": "johannes-staune-mittet",
           "name": "STAUNE-MITTET Johannes",
@@ -23463,7 +23701,7 @@
         },
         {
           "date_of_injury": "2026-07-26",
-          "days_since_injury": "120",
+          "days_since_injury": "127",
           "type": "rider",
           "slug": "goncalo-leaca",
           "name": "LEAÇA Gonçalo",
@@ -23471,7 +23709,7 @@
         },
         {
           "date_of_injury": "2026-08-02",
-          "days_since_injury": "113",
+          "days_since_injury": "120",
           "type": "rider",
           "slug": "toon-aerts",
           "name": "AERTS Toon",
@@ -23479,7 +23717,7 @@
         },
         {
           "date_of_injury": "2026-08-04",
-          "days_since_injury": "111",
+          "days_since_injury": "118",
           "type": "rider",
           "slug": "yanis-berthoud",
           "name": "BERTHOUD Yanis",
@@ -23487,7 +23725,7 @@
         },
         {
           "date_of_injury": "2026-08-06",
-          "days_since_injury": "109",
+          "days_since_injury": "116",
           "type": "rider",
           "slug": "bram-danklof",
           "name": "DANKLOF Bram",
@@ -23495,7 +23733,7 @@
         },
         {
           "date_of_injury": "2026-08-07",
-          "days_since_injury": "108",
+          "days_since_injury": "115",
           "type": "rider",
           "slug": "junior-lecerf",
           "name": "LECERF Junior",
@@ -23503,7 +23741,7 @@
         },
         {
           "date_of_injury": "2026-08-07",
-          "days_since_injury": "108",
+          "days_since_injury": "115",
           "type": "rider",
           "slug": "romain-bardet",
           "name": "BARDET Romain",
@@ -23511,7 +23749,7 @@
         },
         {
           "date_of_injury": "2026-08-08",
-          "days_since_injury": "107",
+          "days_since_injury": "114",
           "type": "rider",
           "slug": "alice-coutinho",
           "name": "COUTINHO Alice",
@@ -23519,7 +23757,7 @@
         },
         {
           "date_of_injury": "2026-08-08",
-          "days_since_injury": "107",
+          "days_since_injury": "114",
           "type": "rider",
           "slug": "goncalo-rodrigues",
           "name": "RODRIGUES Gonçalo",
@@ -23527,7 +23765,7 @@
         },
         {
           "date_of_injury": "2026-08-10",
-          "days_since_injury": "105",
+          "days_since_injury": "112",
           "type": "rider",
           "slug": "albert-withen-philipsen",
           "name": "WITHEN PHILIPSEN Albert",
@@ -23535,7 +23773,7 @@
         },
         {
           "date_of_injury": "2026-08-12",
-          "days_since_injury": "103",
+          "days_since_injury": "110",
           "type": "rider",
           "slug": "stian-fredheim",
           "name": "EDVARDSEN-FREDHEIM Stian",
@@ -23543,7 +23781,7 @@
         },
         {
           "date_of_injury": "2026-08-16",
-          "days_since_injury": "99",
+          "days_since_injury": "106",
           "type": "rider",
           "slug": "justine-nisole",
           "name": "NISOLE Justine",
@@ -23551,7 +23789,7 @@
         },
         {
           "date_of_injury": "2026-08-19",
-          "days_since_injury": "96",
+          "days_since_injury": "103",
           "type": "rider",
           "slug": "gladys-verhulst-wild",
           "name": "VERHULST-WILD Gladys",
@@ -23559,7 +23797,7 @@
         },
         {
           "date_of_injury": "2026-08-19",
-          "days_since_injury": "96",
+          "days_since_injury": "103",
           "type": "rider",
           "slug": "sandy-dujardin",
           "name": "DUJARDIN Sandy",
@@ -23567,7 +23805,7 @@
         },
         {
           "date_of_injury": "2026-08-20",
-          "days_since_injury": "95",
+          "days_since_injury": "102",
           "type": "rider",
           "slug": "amaury-capiot",
           "name": "CAPIOT Amaury",
@@ -23575,7 +23813,7 @@
         },
         {
           "date_of_injury": "2026-08-21",
-          "days_since_injury": "94",
+          "days_since_injury": "101",
           "type": "rider",
           "slug": "albert-torres",
           "name": "TORRES Albert",
@@ -23583,7 +23821,7 @@
         },
         {
           "date_of_injury": "2026-08-21",
-          "days_since_injury": "94",
+          "days_since_injury": "101",
           "type": "rider",
           "slug": "jeremy-lecroq",
           "name": "LECROQ Jérémy",
@@ -23591,7 +23829,7 @@
         },
         {
           "date_of_injury": "2026-08-21",
-          "days_since_injury": "94",
+          "days_since_injury": "101",
           "type": "rider",
           "slug": "huub-artz",
           "name": "ARTZ Huub",
@@ -23599,7 +23837,7 @@
         },
         {
           "date_of_injury": "2026-08-23",
-          "days_since_injury": "92",
+          "days_since_injury": "99",
           "type": "rider",
           "slug": "sergio-geovani-chumil-gonzalez",
           "name": "CHUMIL Sergio Geovani",
@@ -23607,7 +23845,7 @@
         },
         {
           "date_of_injury": "2026-08-26",
-          "days_since_injury": "89",
+          "days_since_injury": "96",
           "type": "rider",
           "slug": "susanne-andersen",
           "name": "ANDERSEN Susanne",
@@ -23615,7 +23853,7 @@
         },
         {
           "date_of_injury": "2026-08-29",
-          "days_since_injury": "86",
+          "days_since_injury": "93",
           "type": "rider",
           "slug": "diego-uriarte-belzunegi",
           "name": "URIARTE Diego",
@@ -23623,7 +23861,7 @@
         },
         {
           "date_of_injury": "2026-08-29",
-          "days_since_injury": "86",
+          "days_since_injury": "93",
           "type": "rider",
           "slug": "tadej-pogacar",
           "name": "POGAČAR Tadej",
@@ -23631,7 +23869,7 @@
         },
         {
           "date_of_injury": "2026-08-30",
-          "days_since_injury": "85",
+          "days_since_injury": "92",
           "type": "rider",
           "slug": "pablo-torres-arias",
           "name": "TORRES Pablo",
@@ -23639,7 +23877,7 @@
         },
         {
           "date_of_injury": "2026-08-30",
-          "days_since_injury": "85",
+          "days_since_injury": "92",
           "type": "rider",
           "slug": "ezra-caudell",
           "name": "CAUDELL Ezra",
@@ -23647,7 +23885,7 @@
         },
         {
           "date_of_injury": "2026-08-30",
-          "days_since_injury": "85",
+          "days_since_injury": "92",
           "type": "rider",
           "slug": "milan-menten",
           "name": "MENTEN Milan",
@@ -23655,7 +23893,7 @@
         },
         {
           "date_of_injury": "2026-08-30",
-          "days_since_injury": "85",
+          "days_since_injury": "92",
           "type": "rider",
           "slug": "paul-keller",
           "name": "KELLER Paul",
@@ -23663,7 +23901,7 @@
         },
         {
           "date_of_injury": "2026-09-01",
-          "days_since_injury": "83",
+          "days_since_injury": "90",
           "type": "rider",
           "slug": "tom-crabbe",
           "name": "CRABBE Tom",
@@ -23671,7 +23909,7 @@
         },
         {
           "date_of_injury": "2026-09-03",
-          "days_since_injury": "81",
+          "days_since_injury": "88",
           "type": "rider",
           "slug": "hamish-mckenzie",
           "name": "MCKENZIE Hamish",
@@ -23679,7 +23917,7 @@
         },
         {
           "date_of_injury": "2026-09-04",
-          "days_since_injury": "80",
+          "days_since_injury": "87",
           "type": "rider",
           "slug": "gregor-muhlberger",
           "name": "MÜHLBERGER Gregor",
@@ -23687,7 +23925,7 @@
         },
         {
           "date_of_injury": "2026-09-04",
-          "days_since_injury": "80",
+          "days_since_injury": "87",
           "type": "rider",
           "slug": "libby-smithson",
           "name": "SMITHSON Libby",
@@ -23695,7 +23933,7 @@
         },
         {
           "date_of_injury": "2026-09-04",
-          "days_since_injury": "80",
+          "days_since_injury": "87",
           "type": "rider",
           "slug": "winand-breuckers",
           "name": "BREUCKERS Winand",
@@ -23703,7 +23941,7 @@
         },
         {
           "date_of_injury": "2026-09-05",
-          "days_since_injury": "79",
+          "days_since_injury": "86",
           "type": "rider",
           "slug": "letizia-paternoster",
           "name": "PATERNOSTER Letizia",
@@ -23711,7 +23949,7 @@
         },
         {
           "date_of_injury": "2026-09-08",
-          "days_since_injury": "76",
+          "days_since_injury": "83",
           "type": "rider",
           "slug": "jan-hernandez-reilhe",
           "name": "HERNÁNDEZ Jan",
@@ -23719,7 +23957,7 @@
         },
         {
           "date_of_injury": "2026-09-09",
-          "days_since_injury": "75",
+          "days_since_injury": "82",
           "type": "rider",
           "slug": "lucas-froget",
           "name": "FROGET Lucas",
@@ -23727,7 +23965,7 @@
         },
         {
           "date_of_injury": "2026-09-09",
-          "days_since_injury": "75",
+          "days_since_injury": "82",
           "type": "rider",
           "slug": "tom-munnix",
           "name": "MUNNIX Tom",
@@ -23735,7 +23973,7 @@
         },
         {
           "date_of_injury": "2026-09-10",
-          "days_since_injury": "74",
+          "days_since_injury": "81",
           "type": "rider",
           "slug": "karl-herzog",
           "name": "HERZOG Karl",
@@ -23743,7 +23981,7 @@
         },
         {
           "date_of_injury": "2026-09-10",
-          "days_since_injury": "74",
+          "days_since_injury": "81",
           "type": "rider",
           "slug": "ilse-pluimers",
           "name": "PLUIMERS Ilse",
@@ -23751,7 +23989,7 @@
         },
         {
           "date_of_injury": "2026-09-10",
-          "days_since_injury": "74",
+          "days_since_injury": "81",
           "type": "rider",
           "slug": "ville-merlov1",
           "name": "MERLÖV Ville",
@@ -23759,7 +23997,7 @@
         },
         {
           "date_of_injury": "2026-09-10",
-          "days_since_injury": "74",
+          "days_since_injury": "81",
           "type": "rider",
           "slug": "mikayla-harvey",
           "name": "HARVEY Mikayla",
@@ -23767,7 +24005,7 @@
         },
         {
           "date_of_injury": "2026-09-10",
-          "days_since_injury": "74",
+          "days_since_injury": "81",
           "type": "rider",
           "slug": "justine-ghekiere",
           "name": "GHEKIERE Justine",
@@ -23775,7 +24013,7 @@
         },
         {
           "date_of_injury": "2026-09-10",
-          "days_since_injury": "74",
+          "days_since_injury": "81",
           "type": "rider",
           "slug": "mischa-bredewold",
           "name": "BREDEWOLD Mischa",
@@ -23783,7 +24021,7 @@
         },
         {
           "date_of_injury": "2026-09-12",
-          "days_since_injury": "72",
+          "days_since_injury": "79",
           "type": "rider",
           "slug": "urska-zigart",
           "name": "ŽIGART Urška",
@@ -23791,7 +24029,7 @@
         },
         {
           "date_of_injury": "2026-09-12",
-          "days_since_injury": "72",
+          "days_since_injury": "79",
           "type": "rider",
           "slug": "chris-hamilton",
           "name": "HAMILTON Chris",
@@ -23799,7 +24037,7 @@
         },
         {
           "date_of_injury": "2026-09-13",
-          "days_since_injury": "71",
+          "days_since_injury": "78",
           "type": "rider",
           "slug": "alice-towers",
           "name": "TOWERS Alice",
@@ -23807,7 +24045,7 @@
         },
         {
           "date_of_injury": "2026-09-13",
-          "days_since_injury": "71",
+          "days_since_injury": "78",
           "type": "rider",
           "slug": "derek-gee",
           "name": "GEE-WEST Derek",
@@ -23815,7 +24053,7 @@
         },
         {
           "date_of_injury": "2026-09-15",
-          "days_since_injury": "69",
+          "days_since_injury": "76",
           "type": "rider",
           "slug": "hugo-page",
           "name": "PAGE Hugo",
@@ -23823,7 +24061,7 @@
         },
         {
           "date_of_injury": "2026-09-16",
-          "days_since_injury": "68",
+          "days_since_injury": "75",
           "type": "rider",
           "slug": "theo-leveque",
           "name": "LÉVÊQUE Théo",
@@ -23831,7 +24069,7 @@
         },
         {
           "date_of_injury": "2026-09-21",
-          "days_since_injury": "63",
+          "days_since_injury": "70",
           "type": "rider",
           "slug": "seff-van-kerckhove",
           "name": "VAN KERCKHOVE Seff",
@@ -23839,7 +24077,7 @@
         },
         {
           "date_of_injury": "2026-09-24",
-          "days_since_injury": "60",
+          "days_since_injury": "67",
           "type": "rider",
           "slug": "leo-hayter",
           "name": "HAYTER Leo",
@@ -23847,7 +24085,7 @@
         },
         {
           "date_of_injury": "2026-09-25",
-          "days_since_injury": "59",
+          "days_since_injury": "66",
           "type": "rider",
           "slug": "sandra-alonso",
           "name": "ALONSO Sandra",
@@ -23855,7 +24093,7 @@
         },
         {
           "date_of_injury": "2026-09-25",
-          "days_since_injury": "59",
+          "days_since_injury": "66",
           "type": "rider",
           "slug": "maria-okrucinska",
           "name": "OKRUCIŃSKA Maria",
@@ -23863,7 +24101,7 @@
         },
         {
           "date_of_injury": "2026-09-26",
-          "days_since_injury": "58",
+          "days_since_injury": "65",
           "type": "rider",
           "slug": "caroline-andersson",
           "name": "ANDERSSON Caroline",
@@ -23871,7 +24109,7 @@
         },
         {
           "date_of_injury": "2026-09-26",
-          "days_since_injury": "58",
+          "days_since_injury": "65",
           "type": "rider",
           "slug": "lauretta-hanson",
           "name": "HANSON Lauretta",
@@ -23879,7 +24117,7 @@
         },
         {
           "date_of_injury": "2026-09-26",
-          "days_since_injury": "58",
+          "days_since_injury": "65",
           "type": "rider",
           "slug": "flora-perkins",
           "name": "PERKINS Flora",
@@ -23887,7 +24125,7 @@
         },
         {
           "date_of_injury": "2026-09-26",
-          "days_since_injury": "58",
+          "days_since_injury": "65",
           "type": "rider",
           "slug": "sigrid-ytterhus-haugset",
           "name": "HAUGSET Sigrid Ytterhus",
@@ -23895,7 +24133,7 @@
         },
         {
           "date_of_injury": "2026-09-26",
-          "days_since_injury": "58",
+          "days_since_injury": "65",
           "type": "rider",
           "slug": "kim-le-court-pienaar",
           "name": "LE COURT-PIENAAR Kim",
@@ -23903,7 +24141,7 @@
         },
         {
           "date_of_injury": "2026-09-26",
-          "days_since_injury": "58",
+          "days_since_injury": "65",
           "type": "rider",
           "slug": "paula-blasi",
           "name": "BLASI Paula",
@@ -23911,7 +24149,7 @@
         },
         {
           "date_of_injury": "2026-09-27",
-          "days_since_injury": "57",
+          "days_since_injury": "64",
           "type": "rider",
           "slug": "geoffrey-bouchard",
           "name": "BOUCHARD Geoffrey",
@@ -23919,7 +24157,7 @@
         },
         {
           "date_of_injury": "2026-09-30",
-          "days_since_injury": "54",
+          "days_since_injury": "61",
           "type": "rider",
           "slug": "mattia-gaffuri",
           "name": "GAFFURI Mattia",
@@ -23927,7 +24165,7 @@
         },
         {
           "date_of_injury": "2026-10-02",
-          "days_since_injury": "52",
+          "days_since_injury": "59",
           "type": "rider",
           "slug": "ronan-auge",
           "name": "AUGÉ Ronan",
@@ -23935,7 +24173,7 @@
         },
         {
           "date_of_injury": "2026-10-05",
-          "days_since_injury": "49",
+          "days_since_injury": "56",
           "type": "rider",
           "slug": "andrea-raccagni-noviero",
           "name": "RACCAGNI NOVIERO Andrea",
@@ -23943,7 +24181,7 @@
         },
         {
           "date_of_injury": "2026-10-05",
-          "days_since_injury": "49",
+          "days_since_injury": "56",
           "type": "rider",
           "slug": "alex-aranburu",
           "name": "ARANBURU Alex",
@@ -23951,7 +24189,7 @@
         },
         {
           "date_of_injury": "2026-10-06",
-          "days_since_injury": "48",
+          "days_since_injury": "55",
           "type": "rider",
           "slug": "luke-plapp",
           "name": "PLAPP Luke",
@@ -23959,7 +24197,7 @@
         },
         {
           "date_of_injury": "2026-10-06",
-          "days_since_injury": "48",
+          "days_since_injury": "55",
           "type": "rider",
           "slug": "gabriela-guerra",
           "name": "GUERRA Gabriela",
@@ -23967,7 +24205,7 @@
         },
         {
           "date_of_injury": "2026-10-07",
-          "days_since_injury": "47",
+          "days_since_injury": "54",
           "type": "rider",
           "slug": "dylan-van-baarle",
           "name": "VAN BAARLE Dylan",
@@ -23975,7 +24213,7 @@
         },
         {
           "date_of_injury": "2026-10-08",
-          "days_since_injury": "46",
+          "days_since_injury": "53",
           "type": "rider",
           "slug": "tofik-beshir",
           "name": "BESHIR Tofik",
@@ -23983,7 +24221,7 @@
         },
         {
           "date_of_injury": "2026-10-10",
-          "days_since_injury": "44",
+          "days_since_injury": "51",
           "type": "rider",
           "slug": "geerike-schreurs",
           "name": "SCHREURS Geerike",
@@ -23991,7 +24229,7 @@
         },
         {
           "date_of_injury": "2026-10-11",
-          "days_since_injury": "43",
+          "days_since_injury": "50",
           "type": "rider",
           "slug": "tim-marsman",
           "name": "MARSMAN Tim",
@@ -23999,7 +24237,7 @@
         },
         {
           "date_of_injury": "2026-10-11",
-          "days_since_injury": "43",
+          "days_since_injury": "50",
           "type": "rider",
           "slug": "tim-marsman",
           "name": "MARSMAN Tim",
@@ -24007,7 +24245,7 @@
         },
         {
           "date_of_injury": "2026-10-11",
-          "days_since_injury": "43",
+          "days_since_injury": "50",
           "type": "rider",
           "slug": "thomas-gachignard",
           "name": "GACHIGNARD Thomas",
@@ -24015,7 +24253,7 @@
         },
         {
           "date_of_injury": "2026-10-15",
-          "days_since_injury": "39",
+          "days_since_injury": "46",
           "type": "rider",
           "slug": "ally-wollaston",
           "name": "WOLLASTON Ally",
@@ -24023,7 +24261,7 @@
         },
         {
           "date_of_injury": "2026-10-31",
-          "days_since_injury": "23",
+          "days_since_injury": "30",
           "type": "rider",
           "slug": "donovan-ramirez",
           "name": "RAMÍREZ Donovan",
@@ -24031,7 +24269,7 @@
         },
         {
           "date_of_injury": "2026-10-31",
-          "days_since_injury": "23",
+          "days_since_injury": "30",
           "type": "rider",
           "slug": "moussa-oumarou",
           "name": "OUMAROU Moussa",
@@ -24039,7 +24277,7 @@
         },
         {
           "date_of_injury": "2026-10-31",
-          "days_since_injury": "23",
+          "days_since_injury": "30",
           "type": "rider",
           "slug": "souleymane-kone",
           "name": "KONE Souleymane",
@@ -24047,7 +24285,7 @@
         },
         {
           "date_of_injury": "2026-11-01",
-          "days_since_injury": "22",
+          "days_since_injury": "29",
           "type": "rider",
           "slug": "paula-blasi",
           "name": "BLASI Paula",
@@ -24055,7 +24293,7 @@
         },
         {
           "date_of_injury": "2026-11-05",
-          "days_since_injury": "18",
+          "days_since_injury": "25",
           "type": "rider",
           "slug": "andrea-alzate-gomez",
           "name": "ALZATE Andrea",
@@ -24063,11 +24301,27 @@
         },
         {
           "date_of_injury": "2026-11-17",
-          "days_since_injury": "6",
+          "days_since_injury": "13",
           "type": "rider",
           "slug": "jasper-de-buyst",
           "name": "DE BUYST Jasper",
           "injury": "Crash in Six Days of Ghent"
+        },
+        {
+          "date_of_injury": "2026-11-22",
+          "days_since_injury": "8",
+          "type": "rider",
+          "slug": "witse-bertels",
+          "name": "BERTELS Witse",
+          "injury": "Crash in the six days of Ghent"
+        },
+        {
+          "date_of_injury": "2026-11-26",
+          "days_since_injury": "4",
+          "type": "rider",
+          "slug": "robrecht-viaene",
+          "name": "VIAENE Robrecht",
+          "injury": "Crash during training"
         }
       ]
     }

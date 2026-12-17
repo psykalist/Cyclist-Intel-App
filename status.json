@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:58:28.086216+00:00",
+  "updated_at": "2026-12-17T17:02:45.841253+00:00",
   "source": "ci",
   "overall": "warning",
   "errors": [],
@@ -14,10 +14,10 @@
     "data_teams": 33,
     "rider_profiles": 2973,
     "live_races": 0,
-    "scraped_at": "2026-12-16T23:18:43.959195+00:00",
-    "data_age_hours": 12.7,
+    "scraped_at": "2026-12-17T17:02:01.443744+00:00",
+    "data_age_hours": 0.0,
     "index_html_bytes": 330574,
-    "scrape_log_run_at": "2026-12-17 00:17 UTC",
+    "scrape_log_run_at": "2026-12-17 18:00 UTC",
     "rider_roster": 1443,
     "rider_missing_profile": 92,
     "rider_missing_palmares": 1211

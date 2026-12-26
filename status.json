@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:30:50.639413+00:00",
+  "updated_at": "2026-12-26T12:00:13.456303+00:00",
   "source": "ci",
   "overall": "warning",
   "errors": [],
@@ -15,7 +15,7 @@
     "rider_profiles": 2973,
     "live_races": 0,
     "scraped_at": "2026-12-25T21:46:34.701504+00:00",
-    "data_age_hours": 5.7,
+    "data_age_hours": 14.2,
     "index_html_bytes": 330574,
     "scrape_log_run_at": "2026-12-25 22:45 UTC",
     "rider_roster": 1443,
